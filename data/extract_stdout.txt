@@ -1,0 +1,10 @@
+report rows (LLM methods) 1260
+H* pairs 102 clusters 35 Counter({'TPC-DS': 91, 'DSB': 11})
+RC_all pairs 623 clusters 178 Counter({'TPC-DS': 454, 'DSB': 169})
+UNSAFE (exec-mismatch NEQ) pairs 88 clusters 67 Counter({'TPC-DS': 64, 'DSB': 24})
+H* by method Counter({'direct_llm_gpt55': 30, 'quite': 30, 'direct_llm_deepseek': 22, 'direct_llm_kimi_k26': 18, 'official_rbot': 2})
+databases Counter({'tpcds_sf10': 518, 'dsb': 193})
+EQ-calib 127 Counter({'EQ_calib_sqlsolver_tpcds': 90, 'EQ_calib_logos_rbot_dsb': 37})
+data/rc_rest_pairs.jsonl 521
+data/norm/rc_rest_pairs.prover.jsonl 521
+rc_all unique ids 623 623 hstar subset True

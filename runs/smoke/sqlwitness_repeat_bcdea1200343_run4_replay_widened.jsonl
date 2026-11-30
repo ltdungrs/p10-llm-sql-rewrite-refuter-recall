@@ -1,0 +1,1 @@
+{"pair_id": "bcdea1200343", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=100,100 order_by=True; multisets differ", "ddl_mode": "widened"}

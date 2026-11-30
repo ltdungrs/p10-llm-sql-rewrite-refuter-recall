@@ -1,0 +1,9 @@
+{"pair_id": "5f45d908c846", "tool": "sqlwitness", "replay": "REPLAY_ERROR", "detail": "counterexample not loadable under the replay DDL: value too long for type character(1)", "ddl_mode": "true"}
+{"pair_id": "c4edbc91e566", "tool": "sqlwitness", "replay": "REPLAY_ERROR", "detail": "counterexample not loadable under the replay DDL: value too long for type character(2)", "ddl_mode": "true"}
+{"pair_id": "233c5ff5b0f8", "tool": "sqlwitness", "replay": "REPLAY_ERROR", "detail": "counterexample not loadable under the replay DDL: value too long for type character(2)", "ddl_mode": "true"}
+{"pair_id": "385acf616a0e", "tool": "sqlwitness", "replay": "REPLAY_ERROR", "detail": "counterexample not loadable under the replay DDL: value too long for type character(6)", "ddl_mode": "true"}
+{"pair_id": "ede24adaeb92", "tool": "sqlwitness", "replay": "REPLAY_ERROR", "detail": "counterexample not loadable under the replay DDL: null value in column \"ca_address_id\" of relation \"customer_address\" violates not-null constraint DETAIL: Failing row contains (1, null, default2 , SD, SD , default2 , AL, SD, null, AL , null, null, default2 ).", "ddl_mode": "true"}
+{"pair_id": "16d709d33018", "tool": "sqlwitness", "replay": "REPLAY_ERROR", "detail": "counterexample not loadable under the replay DDL: value too long for type character(6)", "ddl_mode": "true"}
+{"pair_id": "1f359d352559", "tool": "sqlwitness", "replay": "REPLAY_ERROR", "detail": "counterexample not loadable under the replay DDL: value too long for type character(9)", "ddl_mode": "true"}
+{"pair_id": "8ad714a5489f", "tool": "sqlwitness", "replay": "REPLAY_ERROR", "detail": "counterexample not loadable under the replay DDL: value too long for type character(6)", "ddl_mode": "true"}
+{"pair_id": "c94cef008b30", "tool": "sqlwitness", "replay": "REPLAY_ERROR", "detail": "counterexample not loadable under the replay DDL: value too long for type character(1)", "ddl_mode": "true"}

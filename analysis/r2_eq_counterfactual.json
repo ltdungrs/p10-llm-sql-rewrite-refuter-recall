@@ -1,0 +1,157 @@
+[
+ {
+  "case": "C1",
+  "pair_id": "sqs_tpcds_025",
+  "tool": "lasso",
+  "unedited": {
+   "multiset": false,
+   "ordered": false
+  },
+  "edit": "q2 projected to first 5 columns",
+  "result": {
+   "multiset": true,
+   "ordered": false
+  }
+ },
+ {
+  "case": "C1",
+  "pair_id": "sqs_tpcds_025",
+  "tool": "sqlwitness",
+  "unedited": {
+   "multiset": false,
+   "ordered": false
+  },
+  "edit": "q2 projected to first 5 columns",
+  "result": {
+   "multiset": true,
+   "ordered": true
+  }
+ },
+ {
+  "case": "C1",
+  "pair_id": "sqs_tpcds_056",
+  "tool": "lasso",
+  "unedited": {
+   "multiset": false,
+   "ordered": false
+  },
+  "edit": "q2 projected to first 5 columns",
+  "result": {
+   "multiset": true,
+   "ordered": false
+  }
+ },
+ {
+  "case": "C1",
+  "pair_id": "sqs_tpcds_056",
+  "tool": "sqlwitness",
+  "unedited": {
+   "multiset": false,
+   "ordered": false
+  },
+  "edit": "q2 projected to first 5 columns",
+  "result": {
+   "multiset": true,
+   "ordered": true
+  }
+ },
+ {
+  "case": "C2",
+  "pair_id": "sqs_tpcds_040",
+  "tool": "lasso",
+  "unedited": {
+   "multiset": false,
+   "ordered": false
+  },
+  "edit": "AS CHAR) -> AS VARCHAR)",
+  "result": {
+   "multiset": true,
+   "ordered": true
+  }
+ },
+ {
+  "case": "C2",
+  "pair_id": "sqs_tpcds_040",
+  "tool": "sqlwitness",
+  "unedited": {
+   "multiset": false,
+   "ordered": false
+  },
+  "edit": "AS CHAR) -> AS VARCHAR)",
+  "result": {
+   "multiset": true,
+   "ordered": true
+  }
+ },
+ {
+  "case": "C2",
+  "pair_id": "logos_dsb_query084",
+  "tool": "lasso",
+  "unedited": {
+   "multiset": false,
+   "ordered": false
+  },
+  "edit": "AS CHAR) -> AS VARCHAR)",
+  "result": {
+   "multiset": true,
+   "ordered": true
+  }
+ },
+ {
+  "case": "C2",
+  "pair_id": "logos_dsb_query084",
+  "tool": "sqlwitness",
+  "unedited": {
+   "multiset": false,
+   "ordered": false
+  },
+  "edit": "AS CHAR) -> AS VARCHAR)",
+  "result": {
+   "multiset": true,
+   "ordered": true
+  }
+ },
+ {
+  "case": "C3",
+  "pair_id": "sqs_tpcds_061",
+  "tool": "lasso",
+  "unedited": {
+   "multiset": false,
+   "ordered": false
+  },
+  "edit": "DECIMAL(19, 0) -> DECIMAL(19, 2)",
+  "result": {
+   "multiset": true,
+   "ordered": true
+  }
+ },
+ {
+  "case": "C3",
+  "pair_id": "sqs_tpcds_061",
+  "tool": "sqlwitness",
+  "unedited": {
+   "multiset": false,
+   "ordered": false
+  },
+  "edit": "DECIMAL(19, 0) -> DECIMAL(19, 2)",
+  "result": {
+   "multiset": false,
+   "ordered": false
+  }
+ },
+ {
+  "case": "C4",
+  "pair_id": "logos_dsb_query018",
+  "tool": "lasso",
+  "unedited": {
+   "multiset": false,
+   "ordered": false
+  },
+  "edit": "abs tolerance 0.01",
+  "max_abs_cell_diff": 0.003333333333102928,
+  "result": {
+   "multiset": true,
+   "ordered": true
+  }
+ }
+]

@@ -1,0 +1,6 @@
+2026-11-28T11:14:53 DONE neq_calib/qed n=88
+2026-11-28T11:14:53 DONE neq_calib/sqlsolver n=88
+2026-11-28T11:14:53 DONE neq_calib/sqlwitness n=88
+2026-11-28T11:16:16 neq_calib/sqlwitness_r2 chunk=2 new=2 rc=0 82s 
+2026-11-28T11:17:04 neq_calib/sqlwitness_r2 chunk=2 new=2 rc=0 49s 
+2026-11-28T11:17:08 neq_calib/sqlwitness_r2 chunk=2 new=2 rc=0 4s 

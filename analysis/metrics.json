@@ -1,0 +1,993 @@
+{
+ "populations": {
+  "eq_calib": {
+   "confirmed_via_repair_only": {
+    "lasso": 0,
+    "sqlwitness": 6,
+    "sqlwitness_r2": 0,
+    "sqlwitness_r3": 0
+   },
+   "cost": {
+    "prove_first": {
+     "missing_runs": 190,
+     "order": [
+      "sqlsolver",
+      "qed",
+      "sqlwitness",
+      "sqlwitness_r2",
+      "sqlwitness_r3",
+      "lasso"
+     ],
+     "resolved": 33,
+     "total_s": 13496.5
+    },
+    "refute_first": {
+     "missing_runs": 242,
+     "order": [
+      "sqlwitness",
+      "sqlwitness_r2",
+      "sqlwitness_r3",
+      "lasso",
+      "sqlsolver",
+      "qed"
+     ],
+     "resolved": 33,
+     "total_s": 15190.31
+    }
+   },
+   "coverage_curve": {
+    "prove_first": [
+     [
+      759.5,
+      5
+     ],
+     [
+      1519.0,
+      5
+     ],
+     [
+      3038.1,
+      12
+     ],
+     [
+      4557.1,
+      16
+     ],
+     [
+      7595.2,
+      27
+     ],
+     [
+      11392.7,
+      31
+     ],
+     [
+      15190.3,
+      33
+     ]
+    ],
+    "refute_first": [
+     [
+      759.5,
+      4
+     ],
+     [
+      1519.0,
+      4
+     ],
+     [
+      3038.1,
+      12
+     ],
+     [
+      4557.1,
+      14
+     ],
+     [
+      7595.2,
+      24
+     ],
+     [
+      11392.7,
+      29
+     ],
+     [
+      15190.3,
+      33
+     ]
+    ]
+   },
+   "error_asymmetric_pairs": 0,
+   "n_clusters": 127,
+   "n_clusters_unresolved_after_provers": 101,
+   "n_clusters_with_refuted": 7,
+   "n_pairs": 127,
+   "n_unresolved_after_provers": 101,
+   "per_prover_proved": {
+    "qed": 21,
+    "sqlsolver": 12
+   },
+   "per_refuter_confirmed": {
+    "lasso": 6,
+    "sqlwitness": 6,
+    "sqlwitness_r2": 0,
+    "sqlwitness_r3": 0
+   },
+   "proved_ci": [
+    0.1437,
+    0.2831
+   ],
+   "proved_rate": 0.2047,
+   "refuted_ci_cluster_boot": [
+    0.0157,
+    0.0945
+   ],
+   "refuted_ci_wilson": [
+    0.027,
+    0.1094
+   ],
+   "refuted_in_residual": 7,
+   "refuted_in_residual_ci": [
+    0.034,
+    0.1362
+   ],
+   "refuted_in_residual_rate": 0.0693,
+   "refuted_rate": 0.0551,
+   "refuter_overlap": {
+    "both": 5,
+    "only_lasso": 1,
+    "only_sqlwitness": 1
+   },
+   "sqlwitness_any_confirmed": 6,
+   "states": {
+    "PROVED": 26,
+    "REFUTED": 7,
+    "UNRESOLVED": 94
+   },
+   "tool_time_median_s": {
+    "lasso": 61.012,
+    "qed": 3.912,
+    "sqlsolver": 7.994,
+    "sqlwitness": 3.891,
+    "sqlwitness_r2": null,
+    "sqlwitness_r3": null
+   },
+   "tool_time_total_s": {
+    "lasso": 6938.55,
+    "qed": 2313.17,
+    "sqlsolver": 3681.49,
+    "sqlwitness": 2586.32,
+    "sqlwitness_r2": 0,
+    "sqlwitness_r3": 0
+   },
+   "unconfirmed_only": 2,
+   "unstable_only": 0,
+   "verdicts": {
+    "lasso": {
+     "NEQ": 6,
+     "TIMEOUT": 68,
+     "UNKNOWN": 30,
+     "UNSUPPORTED": 23
+    },
+    "qed": {
+     "EQ": 21,
+     "ERROR": 27,
+     "TIMEOUT": 26,
+     "UNKNOWN": 28,
+     "UNSUPPORTED": 25
+    },
+    "sqlsolver": {
+     "EQ": 12,
+     "TIMEOUT": 52,
+     "UNKNOWN": 20,
+     "UNSUPPORTED": 43
+    },
+    "sqlwitness": {
+     "NEQ": 8,
+     "TIMEOUT": 19,
+     "UNKNOWN": 77,
+     "UNSUPPORTED": 23
+    },
+    "sqlwitness_r2": {
+     "NOT_RUN": 127
+    },
+    "sqlwitness_r3": {
+     "NOT_RUN": 127
+    }
+   },
+   "widened_only_pairs": 0
+  },
+  "hstar": {
+   "confirmed_via_repair_only": {
+    "lasso": 0,
+    "sqlwitness": 1,
+    "sqlwitness_r2": 1,
+    "sqlwitness_r3": 1
+   },
+   "cost": {
+    "prove_first": {
+     "missing_runs": 0,
+     "order": [
+      "sqlsolver",
+      "qed",
+      "sqlwitness",
+      "sqlwitness_r2",
+      "sqlwitness_r3",
+      "lasso"
+     ],
+     "resolved": 9,
+     "total_s": 19593.77
+    },
+    "refute_first": {
+     "missing_runs": 0,
+     "order": [
+      "sqlwitness",
+      "sqlwitness_r2",
+      "sqlwitness_r3",
+      "lasso",
+      "sqlsolver",
+      "qed"
+     ],
+     "resolved": 9,
+     "total_s": 19636.03
+    }
+   },
+   "coverage_curve": {
+    "prove_first": [
+     [
+      981.8,
+      4
+     ],
+     [
+      1963.6,
+      4
+     ],
+     [
+      3927.2,
+      5
+     ],
+     [
+      5890.8,
+      5
+     ],
+     [
+      9818.0,
+      6
+     ],
+     [
+      14727.0,
+      9
+     ],
+     [
+      19636.0,
+      9
+     ]
+    ],
+    "refute_first": [
+     [
+      981.8,
+      4
+     ],
+     [
+      1963.6,
+      4
+     ],
+     [
+      3927.2,
+      5
+     ],
+     [
+      5890.8,
+      5
+     ],
+     [
+      9818.0,
+      6
+     ],
+     [
+      14727.0,
+      9
+     ],
+     [
+      19636.0,
+      9
+     ]
+    ]
+   },
+   "error_asymmetric_pairs": 0,
+   "n_clusters": 35,
+   "n_clusters_unresolved_after_provers": 35,
+   "n_clusters_with_refuted": 5,
+   "n_pairs": 102,
+   "n_unresolved_after_provers": 99,
+   "per_prover_proved": {
+    "qed": 3,
+    "sqlsolver": 0
+   },
+   "per_refuter_confirmed": {
+    "lasso": 6,
+    "sqlwitness": 1,
+    "sqlwitness_r2": 1,
+    "sqlwitness_r3": 1
+   },
+   "proved_ci": [
+    0.0101,
+    0.0829
+   ],
+   "proved_rate": 0.0294,
+   "refuted_ci_cluster_boot": [
+    0.0104,
+    0.11
+   ],
+   "refuted_ci_wilson": [
+    0.0272,
+    0.1224
+   ],
+   "refuted_in_residual": 6,
+   "refuted_in_residual_ci": [
+    0.0281,
+    0.126
+   ],
+   "refuted_in_residual_rate": 0.0606,
+   "refuted_rate": 0.0588,
+   "refuter_overlap": {
+    "both": 1,
+    "only_lasso": 5,
+    "only_sqlwitness": 0
+   },
+   "sqlwitness_any_confirmed": 1,
+   "states": {
+    "PROVED": 3,
+    "REFUTED": 6,
+    "UNRESOLVED": 93
+   },
+   "tool_time_median_s": {
+    "lasso": 68.962,
+    "qed": 9.254,
+    "sqlsolver": 56.55,
+    "sqlwitness": 4.896,
+    "sqlwitness_r2": 4.927,
+    "sqlwitness_r3": 4.791
+   },
+   "tool_time_total_s": {
+    "lasso": 6769.99,
+    "qed": 2179.4,
+    "sqlsolver": 3723.06,
+    "sqlwitness": 2428.26,
+    "sqlwitness_r2": 2333.68,
+    "sqlwitness_r3": 2494.07
+   },
+   "unconfirmed_only": 0,
+   "unstable_only": 0,
+   "verdicts": {
+    "lasso": {
+     "NEQ": 6,
+     "TIMEOUT": 40,
+     "UNKNOWN": 56
+    },
+    "qed": {
+     "EQ": 3,
+     "ERROR": 27,
+     "TIMEOUT": 11,
+     "UNKNOWN": 44,
+     "UNSUPPORTED": 17
+    },
+    "sqlsolver": {
+     "TIMEOUT": 49,
+     "UNKNOWN": 35,
+     "UNSUPPORTED": 18
+    },
+    "sqlwitness": {
+     "NEQ": 1,
+     "TIMEOUT": 17,
+     "UNKNOWN": 84
+    },
+    "sqlwitness_r2": {
+     "NEQ": 1,
+     "TIMEOUT": 15,
+     "UNKNOWN": 86
+    },
+    "sqlwitness_r3": {
+     "NEQ": 1,
+     "TIMEOUT": 22,
+     "UNKNOWN": 79
+    }
+   },
+   "widened_only_pairs": 0
+  },
+  "neq_calib": {
+   "confirmed_via_repair_only": {
+    "lasso": 0,
+    "sqlwitness": 15,
+    "sqlwitness_r2": 14,
+    "sqlwitness_r3": 13
+   },
+   "cost": {
+    "prove_first": {
+     "missing_runs": 0,
+     "order": [
+      "sqlsolver",
+      "qed",
+      "sqlwitness",
+      "sqlwitness_r2",
+      "sqlwitness_r3",
+      "lasso"
+     ],
+     "resolved": 27,
+     "total_s": 15708.0
+    },
+    "refute_first": {
+     "missing_runs": 0,
+     "order": [
+      "sqlwitness",
+      "sqlwitness_r2",
+      "sqlwitness_r3",
+      "lasso",
+      "sqlsolver",
+      "qed"
+     ],
+     "resolved": 27,
+     "total_s": 14735.44
+    }
+   },
+   "coverage_curve": {
+    "prove_first": [
+     [
+      785.4,
+      3
+     ],
+     [
+      1570.8,
+      4
+     ],
+     [
+      3141.6,
+      6
+     ],
+     [
+      4712.4,
+      11
+     ],
+     [
+      7854.0,
+      15
+     ],
+     [
+      11781.0,
+      22
+     ],
+     [
+      15708.0,
+      27
+     ]
+    ],
+    "refute_first": [
+     [
+      785.4,
+      4
+     ],
+     [
+      1570.8,
+      8
+     ],
+     [
+      3141.6,
+      10
+     ],
+     [
+      4712.4,
+      12
+     ],
+     [
+      7854.0,
+      20
+     ],
+     [
+      11781.0,
+      26
+     ],
+     [
+      15708.0,
+      27
+     ]
+    ]
+   },
+   "error_asymmetric_pairs": 0,
+   "n_clusters": 67,
+   "n_clusters_unresolved_after_provers": 65,
+   "n_clusters_with_refuted": 23,
+   "n_pairs": 88,
+   "n_unresolved_after_provers": 86,
+   "per_prover_proved": {
+    "qed": 2,
+    "sqlsolver": 0
+   },
+   "per_refuter_confirmed": {
+    "lasso": 18,
+    "sqlwitness": 15,
+    "sqlwitness_r2": 14,
+    "sqlwitness_r3": 14
+   },
+   "proved_ci": [
+    0.0063,
+    0.0791
+   ],
+   "proved_rate": 0.0227,
+   "refuted_ci_cluster_boot": [
+    0.186,
+    0.3933
+   ],
+   "refuted_ci_wilson": [
+    0.2004,
+    0.3858
+   ],
+   "refuted_in_residual": 25,
+   "refuted_in_residual_ci": [
+    0.2053,
+    0.394
+   ],
+   "refuted_in_residual_rate": 0.2907,
+   "refuted_rate": 0.2841,
+   "refuter_overlap": {
+    "both": 8,
+    "only_lasso": 10,
+    "only_sqlwitness": 7
+   },
+   "sqlwitness_any_confirmed": 15,
+   "states": {
+    "PROVED": 2,
+    "REFUTED": 25,
+    "UNRESOLVED": 61
+   },
+   "tool_time_median_s": {
+    "lasso": 65.281,
+    "qed": 11.507,
+    "sqlsolver": 5.403,
+    "sqlwitness": 3.501,
+    "sqlwitness_r2": 3.458,
+    "sqlwitness_r3": 3.633
+   },
+   "tool_time_total_s": {
+    "lasso": 5588.83,
+    "qed": 2151.23,
+    "sqlsolver": 2145.62,
+    "sqlwitness": 2534.64,
+    "sqlwitness_r2": 2588.77,
+    "sqlwitness_r3": 1904.57
+   },
+   "unconfirmed_only": 1,
+   "unstable_only": 0,
+   "verdicts": {
+    "lasso": {
+     "NEQ": 18,
+     "TIMEOUT": 48,
+     "UNKNOWN": 22
+    },
+    "qed": {
+     "EQ": 2,
+     "ERROR": 11,
+     "TIMEOUT": 22,
+     "UNKNOWN": 27,
+     "UNSUPPORTED": 26
+    },
+    "sqlsolver": {
+     "TIMEOUT": 30,
+     "UNKNOWN": 15,
+     "UNSUPPORTED": 43
+    },
+    "sqlwitness": {
+     "NEQ": 16,
+     "TIMEOUT": 12,
+     "UNKNOWN": 60
+    },
+    "sqlwitness_r2": {
+     "NEQ": 15,
+     "TIMEOUT": 13,
+     "UNKNOWN": 60
+    },
+    "sqlwitness_r3": {
+     "NEQ": 15,
+     "TIMEOUT": 9,
+     "UNKNOWN": 64
+    }
+   },
+   "widened_only_pairs": 0
+  },
+  "rc_all": {
+   "confirmed_via_repair_only": {
+    "lasso": 0,
+    "sqlwitness": 5,
+    "sqlwitness_r2": 1,
+    "sqlwitness_r3": 1
+   },
+   "cost": {
+    "prove_first": {
+     "missing_runs": 870,
+     "order": [
+      "sqlsolver",
+      "qed",
+      "sqlwitness",
+      "sqlwitness_r2",
+      "sqlwitness_r3",
+      "lasso"
+     ],
+     "resolved": 103,
+     "total_s": 86174.17
+    },
+    "refute_first": {
+     "missing_runs": 1034,
+     "order": [
+      "sqlwitness",
+      "sqlwitness_r2",
+      "sqlwitness_r3",
+      "lasso",
+      "sqlsolver",
+      "qed"
+     ],
+     "resolved": 103,
+     "total_s": 92101.07
+    }
+   },
+   "coverage_curve": {
+    "prove_first": [
+     [
+      4605.1,
+      9
+     ],
+     [
+      9210.1,
+      18
+     ],
+     [
+      18420.2,
+      32
+     ],
+     [
+      27630.3,
+      38
+     ],
+     [
+      46050.5,
+      56
+     ],
+     [
+      69075.8,
+      96
+     ],
+     [
+      92101.1,
+      103
+     ]
+    ],
+    "refute_first": [
+     [
+      4605.1,
+      9
+     ],
+     [
+      9210.1,
+      16
+     ],
+     [
+      18420.2,
+      32
+     ],
+     [
+      27630.3,
+      38
+     ],
+     [
+      46050.5,
+      50
+     ],
+     [
+      69075.8,
+      90
+     ],
+     [
+      92101.1,
+      103
+     ]
+    ]
+   },
+   "error_asymmetric_pairs": 0,
+   "n_clusters": 178,
+   "n_clusters_unresolved_after_provers": 173,
+   "n_clusters_with_refuted": 16,
+   "n_pairs": 623,
+   "n_unresolved_after_provers": 538,
+   "per_prover_proved": {
+    "qed": 77,
+    "sqlsolver": 27
+   },
+   "per_refuter_confirmed": {
+    "lasso": 16,
+    "sqlwitness": 5,
+    "sqlwitness_r2": 1,
+    "sqlwitness_r3": 1
+   },
+   "proved_ci": [
+    0.1117,
+    0.1656
+   ],
+   "proved_rate": 0.1364,
+   "refuted_ci_cluster_boot": [
+    0.0158,
+    0.0437
+   ],
+   "refuted_ci_wilson": [
+    0.0184,
+    0.0452
+   ],
+   "refuted_in_residual": 18,
+   "refuted_in_residual_ci": [
+    0.0213,
+    0.0523
+   ],
+   "refuted_in_residual_rate": 0.0335,
+   "refuted_rate": 0.0289,
+   "refuter_overlap": {
+    "both": 3,
+    "only_lasso": 13,
+    "only_sqlwitness": 2
+   },
+   "sqlwitness_any_confirmed": 5,
+   "states": {
+    "PROVED": 85,
+    "REFUTED": 18,
+    "UNRESOLVED": 520
+   },
+   "tool_time_median_s": {
+    "lasso": 65.789,
+    "qed": 6.478,
+    "sqlsolver": 9.623,
+    "sqlwitness": 6.665,
+    "sqlwitness_r2": 4.927,
+    "sqlwitness_r3": 4.791
+   },
+   "tool_time_total_s": {
+    "lasso": 40415.32,
+    "qed": 12082.42,
+    "sqlsolver": 18715.94,
+    "sqlwitness": 17221.78,
+    "sqlwitness_r2": 2333.68,
+    "sqlwitness_r3": 2494.07
+   },
+   "unconfirmed_only": 5,
+   "unstable_only": 0,
+   "verdicts": {
+    "lasso": {
+     "NEQ": 16,
+     "TIMEOUT": 231,
+     "UNKNOWN": 376
+    },
+    "qed": {
+     "EQ": 77,
+     "ERROR": 156,
+     "TIMEOUT": 103,
+     "UNKNOWN": 156,
+     "UNSUPPORTED": 131
+    },
+    "sqlsolver": {
+     "EQ": 27,
+     "TIMEOUT": 256,
+     "UNKNOWN": 132,
+     "UNSUPPORTED": 208
+    },
+    "sqlwitness": {
+     "NEQ": 10,
+     "TIMEOUT": 108,
+     "UNKNOWN": 505
+    },
+    "sqlwitness_r2": {
+     "NEQ": 1,
+     "NOT_RUN": 521,
+     "TIMEOUT": 15,
+     "UNKNOWN": 86
+    },
+    "sqlwitness_r3": {
+     "NEQ": 1,
+     "NOT_RUN": 521,
+     "TIMEOUT": 22,
+     "UNKNOWN": 79
+    }
+   },
+   "widened_only_pairs": 0
+  },
+  "rc_rest": {
+   "confirmed_via_repair_only": {
+    "lasso": 0,
+    "sqlwitness": 4,
+    "sqlwitness_r2": 0,
+    "sqlwitness_r3": 0
+   },
+   "cost": {
+    "prove_first": {
+     "missing_runs": 870,
+     "order": [
+      "sqlsolver",
+      "qed",
+      "sqlwitness",
+      "sqlwitness_r2",
+      "sqlwitness_r3",
+      "lasso"
+     ],
+     "resolved": 94,
+     "total_s": 66580.4
+    },
+    "refute_first": {
+     "missing_runs": 1034,
+     "order": [
+      "sqlwitness",
+      "sqlwitness_r2",
+      "sqlwitness_r3",
+      "lasso",
+      "sqlsolver",
+      "qed"
+     ],
+     "resolved": 94,
+     "total_s": 72465.05
+    }
+   },
+   "coverage_curve": {
+    "prove_first": [
+     [
+      3623.3,
+      9
+     ],
+     [
+      7246.5,
+      14
+     ],
+     [
+      14493.0,
+      27
+     ],
+     [
+      21739.5,
+      33
+     ],
+     [
+      36232.5,
+      50
+     ],
+     [
+      54348.8,
+      88
+     ],
+     [
+      72465.1,
+      94
+     ]
+    ],
+    "refute_first": [
+     [
+      3623.3,
+      9
+     ],
+     [
+      7246.5,
+      11
+     ],
+     [
+      14493.0,
+      24
+     ],
+     [
+      21739.5,
+      33
+     ],
+     [
+      36232.5,
+      45
+     ],
+     [
+      54348.8,
+      82
+     ],
+     [
+      72465.1,
+      94
+     ]
+    ]
+   },
+   "error_asymmetric_pairs": 0,
+   "n_clusters": 154,
+   "n_clusters_unresolved_after_provers": 147,
+   "n_clusters_with_refuted": 11,
+   "n_pairs": 521,
+   "n_unresolved_after_provers": 439,
+   "per_prover_proved": {
+    "qed": 74,
+    "sqlsolver": 27
+   },
+   "per_refuter_confirmed": {
+    "lasso": 10,
+    "sqlwitness": 4,
+    "sqlwitness_r2": 0,
+    "sqlwitness_r3": 0
+   },
+   "proved_ci": [
+    0.1286,
+    0.1912
+   ],
+   "proved_rate": 0.1574,
+   "refuted_ci_cluster_boot": [
+    0.011,
+    0.0379
+   ],
+   "refuted_ci_wilson": [
+    0.0132,
+    0.0398
+   ],
+   "refuted_in_residual": 12,
+   "refuted_in_residual_ci": [
+    0.0157,
+    0.0472
+   ],
+   "refuted_in_residual_rate": 0.0273,
+   "refuted_rate": 0.023,
+   "refuter_overlap": {
+    "both": 2,
+    "only_lasso": 8,
+    "only_sqlwitness": 2
+   },
+   "sqlwitness_any_confirmed": 4,
+   "states": {
+    "PROVED": 82,
+    "REFUTED": 12,
+    "UNRESOLVED": 427
+   },
+   "tool_time_median_s": {
+    "lasso": 64.931,
+    "qed": 5.72,
+    "sqlsolver": 7.845,
+    "sqlwitness": 7.401,
+    "sqlwitness_r2": null,
+    "sqlwitness_r3": null
+   },
+   "tool_time_total_s": {
+    "lasso": 33645.33,
+    "qed": 9903.02,
+    "sqlsolver": 14992.89,
+    "sqlwitness": 14793.53,
+    "sqlwitness_r2": 0,
+    "sqlwitness_r3": 0
+   },
+   "unconfirmed_only": 5,
+   "unstable_only": 0,
+   "verdicts": {
+    "lasso": {
+     "NEQ": 10,
+     "TIMEOUT": 191,
+     "UNKNOWN": 320
+    },
+    "qed": {
+     "EQ": 74,
+     "ERROR": 129,
+     "TIMEOUT": 92,
+     "UNKNOWN": 112,
+     "UNSUPPORTED": 114
+    },
+    "sqlsolver": {
+     "EQ": 27,
+     "TIMEOUT": 207,
+     "UNKNOWN": 97,
+     "UNSUPPORTED": 190
+    },
+    "sqlwitness": {
+     "NEQ": 9,
+     "TIMEOUT": 91,
+     "UNKNOWN": 421
+    },
+    "sqlwitness_r2": {
+     "NOT_RUN": 521
+    },
+    "sqlwitness_r3": {
+     "NOT_RUN": 521
+    }
+   },
+   "widened_only_pairs": 0
+  }
+ }
+}

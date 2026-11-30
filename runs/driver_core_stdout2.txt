@@ -1,0 +1,4 @@
+2026-11-28T08:42:37 DONE neq_calib/qed n=88
+2026-11-28T08:42:38 DONE neq_calib/sqlsolver n=88
+2026-11-28T08:50:41 neq_calib/sqlwitness chunk=3 new=0 rc=DRIVER_TIMEOUT 480s 
+2026-11-28T08:56:54 neq_calib/sqlwitness chunk=3 new=3 rc=0 348s 

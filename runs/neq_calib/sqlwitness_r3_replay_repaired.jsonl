@@ -1,0 +1,15 @@
+{"pair_id": "d33aedc6f4a3", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=None,None order_by=False; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "eed87ff2296a", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=None,None order_by=False; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "a1ecc25049f6", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=None,None order_by=False; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "56a908fb7bec", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=None,None order_by=False; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "4a25420421f0", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=None,None order_by=False; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "bfaf628d0952", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=None,None order_by=False; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "4ab7a480e884", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=2 |r2|=1 limit=None,100 order_by=False; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "0745ed4f4850", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=0 limit=None,None order_by=False; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "33f5fec756b8", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=0 |r2|=1 limit=100,None order_by=False; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "9ac3baca6dd3", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=0 |r2|=1 limit=None,None order_by=False; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "cae8f189f2e0", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=0 |r2|=1 limit=None,None order_by=False; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "7b7a9e1a9131", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=100,None order_by=False; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "e6f3c00743ca", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=None,None order_by=False; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "672b42841800", "tool": "sqlwitness", "replay": "NOT_CONFIRMED", "detail": "|r1|=2 |r2|=2 limit=None,100 order_by=False; results equal", "ddl_mode": "repaired"}
+{"pair_id": "c7000e7c8472", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=3 |r2|=3 limit=100,100 order_by=True; multisets differ", "ddl_mode": "repaired"}

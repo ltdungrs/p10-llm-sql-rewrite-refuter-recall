@@ -1,0 +1,2 @@
+files copied 178 manifest entries 178
+sha256sum -c exit 0 OK 178 not-OK 0 stderr lines 0

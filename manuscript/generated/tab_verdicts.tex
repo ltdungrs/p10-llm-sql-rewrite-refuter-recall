@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering\small
+\caption{Raw tool verdicts on the 623 pairs of RC-all, before replay. A prover cannot output NEQ in our setup. SQLWitness counts are its first run.}\label{tab:verdicts}
+\begin{tabular}{lrrrrrr}
+\toprule
+Tool & EQ & NEQ & UNKNOWN & TIMEOUT & UNSUPP. & ERROR \\
+\midrule
+SQLSolver & 27 & 0 & 132 & 256 & 208 & 0 \\
+QED & 77 & 0 & 156 & 103 & 131 & 156 \\
+SQLWitness & 0 & 10 & 505 & 108 & 0 & 0 \\
+LASSO & 0 & 16 & 376 & 231 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}

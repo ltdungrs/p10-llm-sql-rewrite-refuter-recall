@@ -1,0 +1,1849 @@
+[
+ {
+  "pair_id": "sqs_tpcds_025",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "cex_rows": {
+   "date_dim": 3,
+   "item": 9,
+   "store": 3,
+   "store_sales": 9
+  },
+  "n1": 13,
+  "n2": 13,
+  "q1_rows": [
+   [
+    "D:1.00033792210090997594",
+    null,
+    null,
+    "I:2",
+    "I:1"
+   ],
+   [
+    "D:1.00033582000047974286",
+    "S:billion                                           ",
+    null,
+    "I:1",
+    "I:1"
+   ],
+   [
+    "D:1.00033791122589365451",
+    "S:upon                                              ",
+    null,
+    "I:1",
+    "I:2"
+   ],
+   [
+    "D:1.00033792210090997594",
+    "S:receive                                           ",
+    null,
+    "I:1",
+    "I:3"
+   ],
+   [
+    "D:1.00034006169690786757",
+    "S:book                                              ",
+    null,
+    "I:1",
+    "I:4"
+   ],
+   [
+    "D:1.00033582000047974286",
+    "S:billion                                           ",
+    "S:special                                           ",
+    "I:0",
+    "I:1"
+   ],
+   [
+    "D:1.00033582000047974286",
+    "S:billion                                           ",
+    "S:well                                              ",
+    "I:0",
+    "I:1"
+   ],
+   [
+    "D:1.00034006169690786757",
+    "S:book                                              ",
+    "S:mother                                            ",
+    "I:0",
+    "I:1"
+   ],
+   [
+    "D:1.00034006169690786757",
+    "S:book                                              ",
+    "S:method                                            ",
+    "I:0",
+    "I:1"
+   ],
+   [
+    "D:1.00033582000047974286",
+    "S:receive                                           ",
+    "S:eight                                             ",
+    "I:0",
+    "I:1"
+   ],
+   [
+    "D:1.00033898305084745763",
+    "S:receive                                           ",
+    "S:PM                                                ",
+    "I:0",
+    "I:2"
+   ],
+   [
+    "D:1.00033791122589365451",
+    "S:upon                                              ",
+    "S:drive                                             ",
+    "I:0",
+    "I:1"
+   ]
+  ],
+  "q2_rows": [
+   [
+    "D:1.00033792210090997594",
+    null,
+    null,
+    "I:2",
+    "I:1",
+    null
+   ],
+   [
+    "D:1.00033582000047974286",
+    "S:billion                                           ",
+    null,
+    "I:1",
+    "I:1",
+    null
+   ],
+   [
+    "D:1.00033791122589365451",
+    "S:upon                                              ",
+    null,
+    "I:1",
+    "I:2",
+    null
+   ],
+   [
+    "D:1.00033792210090997594",
+    "S:receive                                           ",
+    null,
+    "I:1",
+    "I:3",
+    null
+   ],
+   [
+    "D:1.00034006169690786757",
+    "S:book                                              ",
+    null,
+    "I:1",
+    "I:4",
+    null
+   ],
+   [
+    "D:1.00033582000047974286",
+    "S:billion                                           ",
+    "S:well                                              ",
+    "I:0",
+    "I:1",
+    "S:billion                                           "
+   ],
+   [
+    "D:1.00033582000047974286",
+    "S:billion                                           ",
+    "S:special                                           ",
+    "I:0",
+    "I:1",
+    "S:billion                                           "
+   ],
+   [
+    "D:1.00034006169690786757",
+    "S:book                                              ",
+    "S:method                                            ",
+    "I:0",
+    "I:1",
+    "S:book                                              "
+   ],
+   [
+    "D:1.00034006169690786757",
+    "S:book                                              ",
+    "S:mother                                            ",
+    "I:0",
+    "I:1",
+    "S:book                                              "
+   ],
+   [
+    "D:1.00033582000047974286",
+    "S:receive                                           ",
+    "S:eight                                             ",
+    "I:0",
+    "I:1",
+    "S:receive                                           "
+   ],
+   [
+    "D:1.00033898305084745763",
+    "S:receive                                           ",
+    "S:PM                                                ",
+    "I:0",
+    "I:2",
+    "S:receive                                           "
+   ],
+   [
+    "D:1.00033791122589365451",
+    "S:upon                                              ",
+    "S:drive                                             ",
+    "I:0",
+    "I:1",
+    "S:upon                                              "
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    5,
+    2,
+    "S:special                                           ",
+    "S:well                                              "
+   ],
+   [
+    6,
+    2,
+    "S:well                                              ",
+    "S:special                                           "
+   ],
+   [
+    7,
+    2,
+    "S:mother                                            ",
+    "S:method                                            "
+   ],
+   [
+    8,
+    2,
+    "S:method                                            ",
+    "S:mother                                            "
+   ]
+  ]
+ },
+ {
+  "pair_id": "sqs_tpcds_025",
+  "tool": "sqlwitness",
+  "ddl_mode": "repaired",
+  "cex_rows": {
+   "dbgen_version": 0,
+   "customer_address": 0,
+   "customer_demographics": 0,
+   "date_dim": 1,
+   "warehouse": 0,
+   "ship_mode": 0,
+   "time_dim": 0,
+   "reason": 0,
+   "income_band": 0,
+   "item": 0,
+   "store": 0,
+   "call_center": 0,
+   "customer": 0,
+   "web_site": 0,
+   "store_returns": 0,
+   "household_demographics": 0,
+   "web_page": 0,
+   "promotion": 0,
+   "catalog_page": 0,
+   "inventory": 0,
+   "catalog_returns": 0,
+   "web_returns": 0,
+   "web_sales": 0,
+   "catalog_sales": 0,
+   "store_sales": 1
+  },
+  "n1": 1,
+  "n2": 1,
+  "q1_rows": [
+   [
+    null,
+    null,
+    null,
+    "I:2",
+    "I:1"
+   ]
+  ],
+  "q2_rows": [
+   [
+    null,
+    null,
+    null,
+    "I:2",
+    "I:1",
+    null
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": []
+ },
+ {
+  "pair_id": "sqs_tpcds_040",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "cex_rows": {
+   "customer_address": 13,
+   "customer_demographics": 13,
+   "income_band": 13,
+   "customer": 13,
+   "store_returns": 13,
+   "household_demographics": 13
+  },
+  "n1": 13,
+  "n2": 13,
+  "q1_rows": [
+   [
+    "S:ago             ",
+    "S:Munoz, Amy"
+   ],
+   [
+    "S:blue            ",
+    "S:Calderon, Matthew"
+   ],
+   [
+    "S:brother         ",
+    "S:Abbott, Debra"
+   ],
+   [
+    "S:chair           ",
+    "S:Gray, Linda"
+   ],
+   [
+    "S:dog             ",
+    "S:Dudley, Adam"
+   ],
+   [
+    "S:election        ",
+    "S:Herrera, Lisa"
+   ],
+   [
+    "S:face            ",
+    "S:Blair, Bridget"
+   ],
+   [
+    "S:purpose         ",
+    "S:Davis, James"
+   ],
+   [
+    "S:require         ",
+    "S:Montgomery, Eric"
+   ],
+   [
+    "S:since           ",
+    "S:Arnold, Helen"
+   ],
+   [
+    "S:sit             ",
+    "S:Hensley, Susan"
+   ],
+   [
+    "S:site            ",
+    "S:Roman, Jeffrey"
+   ]
+  ],
+  "q2_rows": [
+   [
+    "S:ago             ",
+    "S:M, A"
+   ],
+   [
+    "S:blue            ",
+    "S:C, M"
+   ],
+   [
+    "S:brother         ",
+    "S:A, D"
+   ],
+   [
+    "S:chair           ",
+    "S:G, L"
+   ],
+   [
+    "S:dog             ",
+    "S:D, A"
+   ],
+   [
+    "S:election        ",
+    "S:H, L"
+   ],
+   [
+    "S:face            ",
+    "S:B, B"
+   ],
+   [
+    "S:purpose         ",
+    "S:D, J"
+   ],
+   [
+    "S:require         ",
+    "S:M, E"
+   ],
+   [
+    "S:since           ",
+    "S:A, H"
+   ],
+   [
+    "S:sit             ",
+    "S:H, S"
+   ],
+   [
+    "S:site            ",
+    "S:R, J"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    0,
+    1,
+    "S:Munoz, Amy",
+    "S:M, A"
+   ],
+   [
+    1,
+    1,
+    "S:Calderon, Matthew",
+    "S:C, M"
+   ],
+   [
+    2,
+    1,
+    "S:Abbott, Debra",
+    "S:A, D"
+   ],
+   [
+    3,
+    1,
+    "S:Gray, Linda",
+    "S:G, L"
+   ],
+   [
+    4,
+    1,
+    "S:Dudley, Adam",
+    "S:D, A"
+   ],
+   [
+    5,
+    1,
+    "S:Herrera, Lisa",
+    "S:H, L"
+   ],
+   [
+    6,
+    1,
+    "S:Blair, Bridget",
+    "S:B, B"
+   ],
+   [
+    7,
+    1,
+    "S:Davis, James",
+    "S:D, J"
+   ],
+   [
+    8,
+    1,
+    "S:Montgomery, Eric",
+    "S:M, E"
+   ],
+   [
+    9,
+    1,
+    "S:Arnold, Helen",
+    "S:A, H"
+   ],
+   [
+    10,
+    1,
+    "S:Hensley, Susan",
+    "S:H, S"
+   ],
+   [
+    11,
+    1,
+    "S:Roman, Jeffrey",
+    "S:R, J"
+   ]
+  ]
+ },
+ {
+  "pair_id": "sqs_tpcds_040",
+  "tool": "sqlwitness",
+  "ddl_mode": "repaired",
+  "cex_rows": {
+   "dbgen_version": 0,
+   "customer_address": 12,
+   "customer_demographics": 18,
+   "date_dim": 0,
+   "warehouse": 0,
+   "ship_mode": 0,
+   "time_dim": 0,
+   "reason": 0,
+   "income_band": 9,
+   "item": 0,
+   "store": 0,
+   "call_center": 0,
+   "customer": 18,
+   "web_site": 0,
+   "store_returns": 14,
+   "household_demographics": 16,
+   "web_page": 0,
+   "promotion": 0,
+   "catalog_page": 0,
+   "inventory": 0,
+   "catalog_returns": 0,
+   "web_returns": 0,
+   "web_sales": 0,
+   "catalog_sales": 0,
+   "store_sales": 0
+  },
+  "n1": 2,
+  "n2": 2,
+  "q1_rows": [
+   [
+    "S:default1        ",
+    "S:Jackson, default1"
+   ],
+   [
+    "S:default1        ",
+    "S:Jackson, default1"
+   ]
+  ],
+  "q2_rows": [
+   [
+    "S:default1        ",
+    "S:J, d"
+   ],
+   [
+    "S:default1        ",
+    "S:J, d"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    0,
+    1,
+    "S:Jackson, default1",
+    "S:J, d"
+   ],
+   [
+    1,
+    1,
+    "S:Jackson, default1",
+    "S:J, d"
+   ]
+  ]
+ },
+ {
+  "pair_id": "sqs_tpcds_056",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "cex_rows": {
+   "date_dim": 26,
+   "item": 26,
+   "web_sales": 26
+  },
+  "n1": 45,
+  "n2": 45,
+  "q1_rows": [
+   [
+    "D:165896.50",
+    null,
+    null,
+    "I:2",
+    "I:1"
+   ],
+   [
+    null,
+    "S:popular                                           ",
+    null,
+    "I:1",
+    "I:1"
+   ],
+   [
+    null,
+    "S:commercial                                        ",
+    null,
+    "I:1",
+    "I:1"
+   ],
+   [
+    null,
+    "S:company                                           ",
+    null,
+    "I:1",
+    "I:1"
+   ],
+   [
+    null,
+    "S:serve                                             ",
+    null,
+    "I:1",
+    "I:1"
+   ],
+   [
+    null,
+    "S:room                                              ",
+    null,
+    "I:1",
+    "I:1"
+   ],
+   [
+    null,
+    "S:great                                             ",
+    null,
+    "I:1",
+    "I:1"
+   ],
+   [
+    null,
+    "S:table                                             ",
+    null,
+    "I:1",
+    "I:1"
+   ],
+   [
+    null,
+    "S:course                                            ",
+    null,
+    "I:1",
+    "I:1"
+   ],
+   [
+    null,
+    "S:recently                                          ",
+    null,
+    "I:1",
+    "I:1"
+   ],
+   [
+    null,
+    "S:feel                                              ",
+    null,
+    "I:1",
+    "I:1"
+   ],
+   [
+    null,
+    "S:class                                             ",
+    null,
+    "I:1",
+    "I:1"
+   ]
+  ],
+  "q2_rows": [
+   [
+    "D:165896.50",
+    null,
+    null,
+    "I:2",
+    "I:1",
+    null
+   ],
+   [
+    null,
+    "S:popular                                           ",
+    null,
+    "I:1",
+    "I:1",
+    null
+   ],
+   [
+    null,
+    "S:commercial                                        ",
+    null,
+    "I:1",
+    "I:1",
+    null
+   ],
+   [
+    null,
+    "S:company                                           ",
+    null,
+    "I:1",
+    "I:1",
+    null
+   ],
+   [
+    null,
+    "S:room                                              ",
+    null,
+    "I:1",
+    "I:1",
+    null
+   ],
+   [
+    null,
+    "S:serve                                             ",
+    null,
+    "I:1",
+    "I:1",
+    null
+   ],
+   [
+    null,
+    "S:great                                             ",
+    null,
+    "I:1",
+    "I:1",
+    null
+   ],
+   [
+    null,
+    "S:table                                             ",
+    null,
+    "I:1",
+    "I:1",
+    null
+   ],
+   [
+    null,
+    "S:course                                            ",
+    null,
+    "I:1",
+    "I:1",
+    null
+   ],
+   [
+    null,
+    "S:recently                                          ",
+    null,
+    "I:1",
+    "I:1",
+    null
+   ],
+   [
+    null,
+    "S:feel                                              ",
+    null,
+    "I:1",
+    "I:1",
+    null
+   ],
+   [
+    null,
+    "S:class                                             ",
+    null,
+    "I:1",
+    "I:1",
+    null
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    4,
+    1,
+    "S:serve                                             ",
+    "S:room                                              "
+   ],
+   [
+    5,
+    1,
+    "S:room                                              ",
+    "S:serve                                             "
+   ]
+  ]
+ },
+ {
+  "pair_id": "sqs_tpcds_056",
+  "tool": "sqlwitness",
+  "ddl_mode": "repaired",
+  "cex_rows": {
+   "dbgen_version": 0,
+   "customer_address": 0,
+   "customer_demographics": 0,
+   "date_dim": 1,
+   "warehouse": 0,
+   "ship_mode": 0,
+   "time_dim": 0,
+   "reason": 0,
+   "income_band": 0,
+   "item": 0,
+   "store": 0,
+   "call_center": 0,
+   "customer": 0,
+   "web_site": 0,
+   "store_returns": 0,
+   "household_demographics": 0,
+   "web_page": 0,
+   "promotion": 0,
+   "catalog_page": 0,
+   "inventory": 0,
+   "catalog_returns": 0,
+   "web_returns": 0,
+   "web_sales": 1,
+   "catalog_sales": 0,
+   "store_sales": 0
+  },
+  "n1": 1,
+  "n2": 1,
+  "q1_rows": [
+   [
+    null,
+    null,
+    null,
+    "I:2",
+    "I:1"
+   ]
+  ],
+  "q2_rows": [
+   [
+    null,
+    null,
+    null,
+    "I:2",
+    "I:1",
+    null
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": []
+ },
+ {
+  "pair_id": "sqs_tpcds_061",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "cex_rows": {
+   "date_dim": 13,
+   "item": 13,
+   "store": 13,
+   "store_sales": 13
+  },
+  "n1": 89,
+  "n2": 89,
+  "q1_rows": [
+   [
+    "S:arm                                               ",
+    "S:eight                                             ",
+    "S:give                                              ",
+    "S:Michael Evans                                     ",
+    "I:1070",
+    "I:1138",
+    "I:1104",
+    "S:Democrat        ",
+    "D:18625035.00",
+    "I:1"
+   ],
+   [
+    "S:arm                                               ",
+    "S:eight                                             ",
+    "S:give                                              ",
+    "S:Michael Evans                                     ",
+    "I:1070",
+    "I:1138",
+    "I:1104",
+    null,
+    "D:18625035.00",
+    "I:1"
+   ],
+   [
+    "S:arm                                               ",
+    "S:eight                                             ",
+    "S:give                                              ",
+    "S:Michael Evans                                     ",
+    "I:1070",
+    "I:1138",
+    null,
+    null,
+    "D:18625035.00",
+    "I:1"
+   ],
+   [
+    "S:arm                                               ",
+    "S:eight                                             ",
+    "S:give                                              ",
+    "S:Michael Evans                                     ",
+    "I:1070",
+    null,
+    null,
+    null,
+    "D:18625035.00",
+    "I:1"
+   ],
+   [
+    "S:arm                                               ",
+    "S:eight                                             ",
+    "S:give                                              ",
+    "S:Michael Evans                                     ",
+    null,
+    null,
+    null,
+    null,
+    "D:18625035.00",
+    "I:1"
+   ],
+   [
+    "S:arm                                               ",
+    "S:eight                                             ",
+    "S:give                                              ",
+    null,
+    null,
+    null,
+    null,
+    null,
+    "D:18625035.00",
+    "I:1"
+   ],
+   [
+    "S:arm                                               ",
+    "S:eight                                             ",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "D:18625035.00",
+    "I:1"
+   ],
+   [
+    "S:arm                                               ",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "D:18625035.00",
+    "I:1"
+   ],
+   [
+    "S:ask                                               ",
+    "S:bill                                              ",
+    "S:difficult                                         ",
+    "S:Christopher Bass                                  ",
+    "I:1145",
+    "I:1253",
+    "I:1199",
+    "S:whatever        ",
+    "D:19763032.50",
+    "I:1"
+   ],
+   [
+    "S:ask                                               ",
+    "S:bill                                              ",
+    "S:difficult                                         ",
+    "S:Christopher Bass                                  ",
+    "I:1145",
+    "I:1253",
+    "I:1199",
+    null,
+    "D:19763032.50",
+    "I:1"
+   ],
+   [
+    "S:ask                                               ",
+    "S:bill                                              ",
+    "S:difficult                                         ",
+    "S:Christopher Bass                                  ",
+    "I:1145",
+    "I:1253",
+    null,
+    null,
+    "D:19763032.50",
+    "I:1"
+   ],
+   [
+    "S:ask                                               ",
+    "S:bill                                              ",
+    "S:difficult                                         ",
+    "S:Christopher Bass                                  ",
+    "I:1145",
+    null,
+    null,
+    null,
+    "D:19763032.50",
+    "I:1"
+   ]
+  ],
+  "q2_rows": [
+   [
+    "S:arm                                               ",
+    "S:eight                                             ",
+    "S:give                                              ",
+    "S:Michael Evans                                     ",
+    "I:1070",
+    "I:1138",
+    "I:1104",
+    "S:Democrat        ",
+    "D:18625035",
+    "I:1"
+   ],
+   [
+    "S:arm                                               ",
+    "S:eight                                             ",
+    "S:give                                              ",
+    "S:Michael Evans                                     ",
+    "I:1070",
+    "I:1138",
+    "I:1104",
+    null,
+    "D:18625035",
+    "I:1"
+   ],
+   [
+    "S:arm                                               ",
+    "S:eight                                             ",
+    "S:give                                              ",
+    "S:Michael Evans                                     ",
+    "I:1070",
+    "I:1138",
+    null,
+    null,
+    "D:18625035",
+    "I:1"
+   ],
+   [
+    "S:arm                                               ",
+    "S:eight                                             ",
+    "S:give                                              ",
+    "S:Michael Evans                                     ",
+    "I:1070",
+    null,
+    null,
+    null,
+    "D:18625035",
+    "I:1"
+   ],
+   [
+    "S:arm                                               ",
+    "S:eight                                             ",
+    "S:give                                              ",
+    "S:Michael Evans                                     ",
+    null,
+    null,
+    null,
+    null,
+    "D:18625035",
+    "I:1"
+   ],
+   [
+    "S:arm                                               ",
+    "S:eight                                             ",
+    "S:give                                              ",
+    null,
+    null,
+    null,
+    null,
+    null,
+    "D:18625035",
+    "I:1"
+   ],
+   [
+    "S:arm                                               ",
+    "S:eight                                             ",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "D:18625035",
+    "I:1"
+   ],
+   [
+    "S:arm                                               ",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "D:18625035",
+    "I:1"
+   ],
+   [
+    "S:ask                                               ",
+    "S:bill                                              ",
+    "S:difficult                                         ",
+    "S:Christopher Bass                                  ",
+    "I:1145",
+    "I:1253",
+    "I:1199",
+    "S:whatever        ",
+    "D:19763033",
+    "I:1"
+   ],
+   [
+    "S:ask                                               ",
+    "S:bill                                              ",
+    "S:difficult                                         ",
+    "S:Christopher Bass                                  ",
+    "I:1145",
+    "I:1253",
+    "I:1199",
+    null,
+    "D:19763033",
+    "I:1"
+   ],
+   [
+    "S:ask                                               ",
+    "S:bill                                              ",
+    "S:difficult                                         ",
+    "S:Christopher Bass                                  ",
+    "I:1145",
+    "I:1253",
+    null,
+    null,
+    "D:19763033",
+    "I:1"
+   ],
+   [
+    "S:ask                                               ",
+    "S:bill                                              ",
+    "S:difficult                                         ",
+    "S:Christopher Bass                                  ",
+    "I:1145",
+    null,
+    null,
+    null,
+    "D:19763033",
+    "I:1"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    0,
+    8,
+    "D:18625035.00",
+    "D:18625035"
+   ],
+   [
+    1,
+    8,
+    "D:18625035.00",
+    "D:18625035"
+   ],
+   [
+    2,
+    8,
+    "D:18625035.00",
+    "D:18625035"
+   ],
+   [
+    3,
+    8,
+    "D:18625035.00",
+    "D:18625035"
+   ],
+   [
+    4,
+    8,
+    "D:18625035.00",
+    "D:18625035"
+   ],
+   [
+    5,
+    8,
+    "D:18625035.00",
+    "D:18625035"
+   ],
+   [
+    6,
+    8,
+    "D:18625035.00",
+    "D:18625035"
+   ],
+   [
+    7,
+    8,
+    "D:18625035.00",
+    "D:18625035"
+   ],
+   [
+    8,
+    8,
+    "D:19763032.50",
+    "D:19763033"
+   ],
+   [
+    9,
+    8,
+    "D:19763032.50",
+    "D:19763033"
+   ],
+   [
+    10,
+    8,
+    "D:19763032.50",
+    "D:19763033"
+   ],
+   [
+    11,
+    8,
+    "D:19763032.50",
+    "D:19763033"
+   ]
+  ]
+ },
+ {
+  "pair_id": "sqs_tpcds_061",
+  "tool": "sqlwitness",
+  "ddl_mode": "repaired",
+  "cex_rows": {
+   "dbgen_version": 0,
+   "customer_address": 0,
+   "customer_demographics": 0,
+   "date_dim": 1,
+   "warehouse": 0,
+   "ship_mode": 0,
+   "time_dim": 0,
+   "reason": 0,
+   "income_band": 0,
+   "item": 0,
+   "store": 0,
+   "call_center": 0,
+   "customer": 0,
+   "web_site": 0,
+   "store_returns": 0,
+   "household_demographics": 0,
+   "web_page": 0,
+   "promotion": 0,
+   "catalog_page": 0,
+   "inventory": 0,
+   "catalog_returns": 0,
+   "web_returns": 0,
+   "web_sales": 0,
+   "catalog_sales": 0,
+   "store_sales": 1
+  },
+  "n1": 1,
+  "n2": 1,
+  "q1_rows": [
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "I:1"
+   ]
+  ],
+  "q2_rows": [
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "D:0",
+    "I:1"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    0,
+    8,
+    null,
+    "D:0"
+   ]
+  ]
+ },
+ {
+  "pair_id": "logos_dsb_query018",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "cex_rows": {
+   "customer_address": 13,
+   "customer_demographics": 13,
+   "date_dim": 13,
+   "item": 15,
+   "customer": 13,
+   "catalog_sales": 3
+  },
+  "n1": 5,
+  "n2": 5,
+  "q1_rows": [
+   [
+    "S:others          ",
+    "S:Cote d'Ivoire",
+    "S:GA",
+    "S:our",
+    "D:6640.6666666666666667",
+    "D:6652.5000000000000000",
+    "D:6743.5000000000000000",
+    "D:6665.5000000000000000",
+    "D:6821.5000000000000000",
+    "D:6937.0000000000000000"
+   ],
+   [
+    "S:others          ",
+    "S:Cote d'Ivoire",
+    "S:GA",
+    null,
+    "D:6640.6666666666666667",
+    "D:6652.5000000000000000",
+    "D:6743.5000000000000000",
+    "D:6665.5000000000000000",
+    "D:6821.5000000000000000",
+    "D:6937.0000000000000000"
+   ],
+   [
+    "S:others          ",
+    "S:Cote d'Ivoire",
+    null,
+    null,
+    "D:6640.6666666666666667",
+    "D:6652.5000000000000000",
+    "D:6743.5000000000000000",
+    "D:6665.5000000000000000",
+    "D:6821.5000000000000000",
+    "D:6937.0000000000000000"
+   ],
+   [
+    "S:others          ",
+    null,
+    null,
+    null,
+    "D:6640.6666666666666667",
+    "D:6652.5000000000000000",
+    "D:6743.5000000000000000",
+    "D:6665.5000000000000000",
+    "D:6821.5000000000000000",
+    "D:6937.0000000000000000"
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    "D:6640.6666666666666667",
+    "D:6652.5000000000000000",
+    "D:6743.5000000000000000",
+    "D:6665.5000000000000000",
+    "D:6821.5000000000000000",
+    "D:6937.0000000000000000"
+   ]
+  ],
+  "q2_rows": [
+   [
+    "S:others          ",
+    "S:Cote d'Ivoire",
+    "S:GA",
+    "S:our",
+    "D:6640.67",
+    "D:6652.50",
+    "D:6743.50",
+    "D:6665.50",
+    "D:6821.50",
+    "D:6937.00"
+   ],
+   [
+    "S:others          ",
+    "S:Cote d'Ivoire",
+    "S:GA",
+    null,
+    "D:6640.67",
+    "D:6652.50",
+    "D:6743.50",
+    "D:6665.50",
+    "D:6821.50",
+    "D:6937.00"
+   ],
+   [
+    "S:others          ",
+    "S:Cote d'Ivoire",
+    null,
+    null,
+    "D:6640.67",
+    "D:6652.50",
+    "D:6743.50",
+    "D:6665.50",
+    "D:6821.50",
+    "D:6937.00"
+   ],
+   [
+    "S:others          ",
+    null,
+    null,
+    null,
+    "D:6640.67",
+    "D:6652.50",
+    "D:6743.50",
+    "D:6665.50",
+    "D:6821.50",
+    "D:6937.00"
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    "D:6640.67",
+    "D:6652.50",
+    "D:6743.50",
+    "D:6665.50",
+    "D:6821.50",
+    "D:6937.00"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": true,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    0,
+    4,
+    "D:6640.6666666666666667",
+    "D:6640.67"
+   ],
+   [
+    0,
+    5,
+    "D:6652.5000000000000000",
+    "D:6652.50"
+   ],
+   [
+    0,
+    6,
+    "D:6743.5000000000000000",
+    "D:6743.50"
+   ],
+   [
+    0,
+    7,
+    "D:6665.5000000000000000",
+    "D:6665.50"
+   ],
+   [
+    0,
+    8,
+    "D:6821.5000000000000000",
+    "D:6821.50"
+   ],
+   [
+    0,
+    9,
+    "D:6937.0000000000000000",
+    "D:6937.00"
+   ],
+   [
+    1,
+    4,
+    "D:6640.6666666666666667",
+    "D:6640.67"
+   ],
+   [
+    1,
+    5,
+    "D:6652.5000000000000000",
+    "D:6652.50"
+   ],
+   [
+    1,
+    6,
+    "D:6743.5000000000000000",
+    "D:6743.50"
+   ],
+   [
+    1,
+    7,
+    "D:6665.5000000000000000",
+    "D:6665.50"
+   ],
+   [
+    1,
+    8,
+    "D:6821.5000000000000000",
+    "D:6821.50"
+   ],
+   [
+    1,
+    9,
+    "D:6937.0000000000000000",
+    "D:6937.00"
+   ]
+  ]
+ },
+ {
+  "pair_id": "logos_dsb_query080",
+  "tool": "sqlwitness",
+  "ddl_mode": "repaired",
+  "cex_rows": {
+   "dbgen_version": 0,
+   "customer_address": 0,
+   "customer_demographics": 0,
+   "date_dim": 1,
+   "warehouse": 0,
+   "ship_mode": 0,
+   "time_dim": 0,
+   "reason": 0,
+   "income_band": 0,
+   "item": 0,
+   "store": 0,
+   "call_center": 0,
+   "customer": 0,
+   "web_site": 0,
+   "store_returns": 1,
+   "household_demographics": 0,
+   "web_page": 0,
+   "promotion": 0,
+   "catalog_page": 0,
+   "inventory": 0,
+   "catalog_returns": 1,
+   "web_returns": 0,
+   "web_sales": 1,
+   "catalog_sales": 1,
+   "store_sales": 1
+  },
+  "n1": 1,
+  "n2": 1,
+  "q1_rows": [
+   [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  "q2_rows": [
+   [
+    null,
+    null,
+    null,
+    "D:0",
+    null
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    0,
+    3,
+    null,
+    "D:0"
+   ]
+  ]
+ },
+ {
+  "pair_id": "logos_dsb_query084",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "cex_rows": {
+   "customer_address": 13,
+   "customer_demographics": 13,
+   "income_band": 13,
+   "customer": 13,
+   "store_returns": 13,
+   "household_demographics": 13
+  },
+  "n1": 13,
+  "n2": 13,
+  "q1_rows": [
+   [
+    "S:ago             ",
+    "S:Munoz, Amy"
+   ],
+   [
+    "S:blue            ",
+    "S:Calderon, Matthew"
+   ],
+   [
+    "S:brother         ",
+    "S:Abbott, Debra"
+   ],
+   [
+    "S:chair           ",
+    "S:Gray, Linda"
+   ],
+   [
+    "S:dog             ",
+    "S:Dudley, Adam"
+   ],
+   [
+    "S:election        ",
+    "S:Herrera, Lisa"
+   ],
+   [
+    "S:face            ",
+    "S:Blair, Bridget"
+   ],
+   [
+    "S:purpose         ",
+    "S:Davis, James"
+   ],
+   [
+    "S:require         ",
+    "S:Montgomery, Eric"
+   ],
+   [
+    "S:since           ",
+    "S:Arnold, Helen"
+   ],
+   [
+    "S:sit             ",
+    "S:Hensley, Susan"
+   ],
+   [
+    "S:site            ",
+    "S:Roman, Jeffrey"
+   ]
+  ],
+  "q2_rows": [
+   [
+    "S:ago             ",
+    "S:M, A"
+   ],
+   [
+    "S:blue            ",
+    "S:C, M"
+   ],
+   [
+    "S:brother         ",
+    "S:A, D"
+   ],
+   [
+    "S:chair           ",
+    "S:G, L"
+   ],
+   [
+    "S:dog             ",
+    "S:D, A"
+   ],
+   [
+    "S:election        ",
+    "S:H, L"
+   ],
+   [
+    "S:face            ",
+    "S:B, B"
+   ],
+   [
+    "S:purpose         ",
+    "S:D, J"
+   ],
+   [
+    "S:require         ",
+    "S:M, E"
+   ],
+   [
+    "S:since           ",
+    "S:A, H"
+   ],
+   [
+    "S:sit             ",
+    "S:H, S"
+   ],
+   [
+    "S:site            ",
+    "S:R, J"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    0,
+    1,
+    "S:Munoz, Amy",
+    "S:M, A"
+   ],
+   [
+    1,
+    1,
+    "S:Calderon, Matthew",
+    "S:C, M"
+   ],
+   [
+    2,
+    1,
+    "S:Abbott, Debra",
+    "S:A, D"
+   ],
+   [
+    3,
+    1,
+    "S:Gray, Linda",
+    "S:G, L"
+   ],
+   [
+    4,
+    1,
+    "S:Dudley, Adam",
+    "S:D, A"
+   ],
+   [
+    5,
+    1,
+    "S:Herrera, Lisa",
+    "S:H, L"
+   ],
+   [
+    6,
+    1,
+    "S:Blair, Bridget",
+    "S:B, B"
+   ],
+   [
+    7,
+    1,
+    "S:Davis, James",
+    "S:D, J"
+   ],
+   [
+    8,
+    1,
+    "S:Montgomery, Eric",
+    "S:M, E"
+   ],
+   [
+    9,
+    1,
+    "S:Arnold, Helen",
+    "S:A, H"
+   ],
+   [
+    10,
+    1,
+    "S:Hensley, Susan",
+    "S:H, S"
+   ],
+   [
+    11,
+    1,
+    "S:Roman, Jeffrey",
+    "S:R, J"
+   ]
+  ]
+ },
+ {
+  "pair_id": "logos_dsb_query084",
+  "tool": "sqlwitness",
+  "ddl_mode": "repaired",
+  "cex_rows": {
+   "dbgen_version": 0,
+   "customer_address": 21,
+   "customer_demographics": 14,
+   "date_dim": 0,
+   "warehouse": 0,
+   "ship_mode": 0,
+   "time_dim": 0,
+   "reason": 0,
+   "income_band": 9,
+   "item": 0,
+   "store": 0,
+   "call_center": 0,
+   "customer": 11,
+   "web_site": 0,
+   "store_returns": 15,
+   "household_demographics": 7,
+   "web_page": 0,
+   "promotion": 0,
+   "catalog_page": 0,
+   "inventory": 0,
+   "catalog_returns": 0,
+   "web_returns": 0,
+   "web_sales": 0,
+   "catalog_sales": 0,
+   "store_sales": 0
+  },
+  "n1": 1,
+  "n2": 1,
+  "q1_rows": [
+   [
+    "S:default1        ",
+    "S:default1, "
+   ]
+  ],
+  "q2_rows": [
+   [
+    "S:default1        ",
+    "S:d, "
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    0,
+    1,
+    "S:default1, ",
+    "S:d, "
+   ]
+  ]
+ }
+]

@@ -1,0 +1,1 @@
+{"pair_id": "bcdea1200343", "tool": "sqlwitness", "replay": "REPLAY_ERROR", "detail": "counterexample not loadable under true DDL: value too long for type character(9)", "ddl_mode": "true"}

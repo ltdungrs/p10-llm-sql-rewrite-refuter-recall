@@ -1,0 +1,1322 @@
+[
+ {
+  "pair_id": "5f45d908c846",
+  "tool": "sqlwitness",
+  "ddl_mode": "repaired",
+  "in_hstar": false,
+  "limit1": true,
+  "limit2": true,
+  "cex_rows": {
+   "dbgen_version": 0,
+   "customer_address": 0,
+   "customer_demographics": 0,
+   "date_dim": 9,
+   "warehouse": 0,
+   "ship_mode": 0,
+   "time_dim": 0,
+   "reason": 0,
+   "income_band": 0,
+   "item": 19,
+   "store": 0,
+   "call_center": 0,
+   "customer": 0,
+   "web_site": 0,
+   "store_returns": 0,
+   "household_demographics": 0,
+   "web_page": 0,
+   "promotion": 0,
+   "catalog_page": 0,
+   "inventory": 0,
+   "catalog_returns": 0,
+   "web_returns": 0,
+   "web_sales": 0,
+   "catalog_sales": 11,
+   "store_sales": 0
+  },
+  "n1": 1,
+  "n2": 2,
+  "q1_rows": [
+   [
+    "S:30",
+    "S:Books                                             ",
+    "S:default1                                          ",
+    "D:101.00",
+    "D:1.00",
+    "D:100.0000000000000000"
+   ]
+  ],
+  "q2_rows": [
+   [
+    "S:30",
+    "S:Books                                             ",
+    "S:default1                                          ",
+    "D:101.00",
+    "D:1.00",
+    "D:100.0000000000000000"
+   ],
+   [
+    "S:Home",
+    "S:Home                                              ",
+    "S:default2                                          ",
+    "D:99.00",
+    "D:99.00",
+    "D:100.0000000000000000"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "c18937b4ba68",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": false,
+  "limit1": true,
+  "limit2": true,
+  "cex_rows": {
+   "date_dim": 39,
+   "item": 13,
+   "store": 13,
+   "store_returns": 13,
+   "catalog_sales": 13,
+   "store_sales": 13
+  },
+  "n1": 0,
+  "n2": 1,
+  "q1_rows": [],
+  "q2_rows": [
+   [
+    "S:occur           ",
+    "S:man",
+    "S:party           ",
+    "S:Juan Cooper",
+    "D:19106.50",
+    "D:18800.50",
+    "D:2258.50"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "fceb65d6881d",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": false,
+  "limit1": true,
+  "limit2": true,
+  "cex_rows": {
+   "customer_address": 14,
+   "date_dim": 14,
+   "item": 14,
+   "store": 14,
+   "customer": 14,
+   "store_sales": 14
+  },
+  "n1": 1,
+  "n2": 1,
+  "q1_rows": [
+   [
+    null,
+    "D:33377.50",
+    null
+   ]
+  ],
+  "q2_rows": [
+   [
+    "D:0",
+    "D:33377.50",
+    "D:0.000000000000000000000000"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    0,
+    0,
+    null,
+    "D:0"
+   ],
+   [
+    0,
+    2,
+    null,
+    "D:0.000000000000000000000000"
+   ]
+  ]
+ },
+ {
+  "pair_id": "c4edbc91e566",
+  "tool": "sqlwitness",
+  "ddl_mode": "repaired",
+  "in_hstar": false,
+  "limit1": false,
+  "limit2": true,
+  "cex_rows": {
+   "dbgen_version": 0,
+   "customer_address": 9,
+   "customer_demographics": 24,
+   "date_dim": 17,
+   "warehouse": 0,
+   "ship_mode": 0,
+   "time_dim": 0,
+   "reason": 0,
+   "income_band": 0,
+   "item": 0,
+   "store": 0,
+   "call_center": 0,
+   "customer": 25,
+   "web_site": 0,
+   "store_returns": 0,
+   "household_demographics": 0,
+   "web_page": 0,
+   "promotion": 0,
+   "catalog_page": 0,
+   "inventory": 0,
+   "catalog_returns": 0,
+   "web_returns": 0,
+   "web_sales": 13,
+   "catalog_sales": 24,
+   "store_sales": 16
+  },
+  "n1": 0,
+  "n2": 1,
+  "q1_rows": [],
+  "q2_rows": [
+   [
+    "S:A",
+    "S:d",
+    "S:AL                  ",
+    "I:1",
+    "I:0",
+    "I:1",
+    "S:TN        ",
+    "I:1"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "117c9a13fd29",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": true,
+  "limit1": false,
+  "limit2": true,
+  "cex_rows": {
+   "date_dim": 6,
+   "item": 6,
+   "call_center": 6,
+   "catalog_sales": 7
+  },
+  "n1": 0,
+  "n2": 2,
+  "q1_rows": [],
+  "q2_rows": [
+   [
+    "S:customer                                          ",
+    "S:change                                            ",
+    "I:1999",
+    "D:79878.750000000000",
+    "D:53252.50",
+    "D:106505.00",
+    null
+   ],
+   [
+    "S:customer                                          ",
+    "S:change                                            ",
+    "I:1999",
+    "D:79878.750000000000",
+    "D:106505.00",
+    null,
+    "D:53252.50"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "117c9a13fd29",
+  "tool": "sqlwitness",
+  "ddl_mode": "repaired",
+  "in_hstar": true,
+  "limit1": false,
+  "limit2": true,
+  "cex_rows": {
+   "dbgen_version": 0,
+   "customer_address": 0,
+   "customer_demographics": 0,
+   "date_dim": 11,
+   "warehouse": 0,
+   "ship_mode": 0,
+   "time_dim": 0,
+   "reason": 0,
+   "income_band": 0,
+   "item": 14,
+   "store": 0,
+   "call_center": 17,
+   "customer": 0,
+   "web_site": 0,
+   "store_returns": 0,
+   "household_demographics": 0,
+   "web_page": 0,
+   "promotion": 0,
+   "catalog_page": 0,
+   "inventory": 0,
+   "catalog_returns": 0,
+   "web_returns": 0,
+   "web_sales": 0,
+   "catalog_sales": 10,
+   "store_sales": 17
+  },
+  "n1": 0,
+  "n2": 2,
+  "q1_rows": [],
+  "q2_rows": [
+   [
+    "S:default2                                          ",
+    "S:default2                                          ",
+    "I:1999",
+    "D:1005.5000000000000000",
+    "D:11.00",
+    "D:2000.00",
+    null
+   ],
+   [
+    "S:default2                                          ",
+    "S:default2                                          ",
+    "I:1999",
+    "D:1005.5000000000000000",
+    "D:2000.00",
+    null,
+    "D:11.00"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "117c9a13fd29",
+  "tool": "sqlwitness_r2",
+  "ddl_mode": "repaired",
+  "in_hstar": true,
+  "limit1": false,
+  "limit2": true,
+  "cex_rows": {
+   "dbgen_version": 0,
+   "customer_address": 0,
+   "customer_demographics": 0,
+   "date_dim": 76,
+   "warehouse": 0,
+   "ship_mode": 0,
+   "time_dim": 0,
+   "reason": 0,
+   "income_band": 0,
+   "item": 74,
+   "store": 0,
+   "call_center": 74,
+   "customer": 0,
+   "web_site": 0,
+   "store_returns": 0,
+   "household_demographics": 0,
+   "web_page": 0,
+   "promotion": 0,
+   "catalog_page": 0,
+   "inventory": 0,
+   "catalog_returns": 0,
+   "web_returns": 0,
+   "web_sales": 0,
+   "catalog_sales": 89,
+   "store_sales": 36
+  },
+  "n1": 0,
+  "n2": 2,
+  "q1_rows": [],
+  "q2_rows": [
+   [
+    null,
+    "S:default2                                          ",
+    "I:1999",
+    "D:1002.0000000000000000",
+    "D:3.00",
+    "D:2001.00",
+    null
+   ],
+   [
+    null,
+    "S:default2                                          ",
+    "I:1999",
+    "D:1002.0000000000000000",
+    "D:2001.00",
+    null,
+    "D:3.00"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "117c9a13fd29",
+  "tool": "sqlwitness_r3",
+  "ddl_mode": "repaired",
+  "in_hstar": true,
+  "limit1": false,
+  "limit2": true,
+  "cex_rows": {
+   "dbgen_version": 0,
+   "customer_address": 0,
+   "customer_demographics": 0,
+   "date_dim": 31,
+   "warehouse": 0,
+   "ship_mode": 0,
+   "time_dim": 0,
+   "reason": 0,
+   "income_band": 0,
+   "item": 56,
+   "store": 0,
+   "call_center": 64,
+   "customer": 0,
+   "web_site": 0,
+   "store_returns": 0,
+   "household_demographics": 0,
+   "web_page": 0,
+   "promotion": 0,
+   "catalog_page": 0,
+   "inventory": 0,
+   "catalog_returns": 0,
+   "web_returns": 0,
+   "web_sales": 0,
+   "catalog_sales": 29,
+   "store_sales": 59
+  },
+  "n1": 0,
+  "n2": 2,
+  "q1_rows": [],
+  "q2_rows": [
+   [
+    null,
+    null,
+    "I:1999",
+    "D:6.0000000000000000",
+    "D:0.00",
+    "D:12.00",
+    null
+   ],
+   [
+    null,
+    null,
+    "I:1999",
+    "D:6.0000000000000000",
+    "D:12.00",
+    null,
+    "D:0.00"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "5dee9542d349",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": true,
+  "limit1": true,
+  "limit2": true,
+  "cex_rows": {
+   "date_dim": 13,
+   "item": 13,
+   "inventory": 13,
+   "store_sales": 13
+  },
+  "n1": 1,
+  "n2": 13,
+  "q1_rows": [
+   [
+    "S:val_196372      ",
+    "S:val_196373",
+    "D:44.00"
+   ]
+  ],
+  "q2_rows": [
+   [
+    "S:val_196372      ",
+    "S:val_196373",
+    "D:44.00"
+   ],
+   [
+    "S:val_196372      ",
+    "S:val_196373",
+    "D:44.00"
+   ],
+   [
+    "S:val_196372      ",
+    "S:val_196373",
+    "D:44.00"
+   ],
+   [
+    "S:val_196372      ",
+    "S:val_196373",
+    "D:44.00"
+   ],
+   [
+    "S:val_196372      ",
+    "S:val_196373",
+    "D:44.00"
+   ],
+   [
+    "S:val_196372      ",
+    "S:val_196373",
+    "D:44.00"
+   ],
+   [
+    "S:val_196372      ",
+    "S:val_196373",
+    "D:44.00"
+   ],
+   [
+    "S:val_196372      ",
+    "S:val_196373",
+    "D:44.00"
+   ],
+   [
+    "S:val_196372      ",
+    "S:val_196373",
+    "D:44.00"
+   ],
+   [
+    "S:val_196372      ",
+    "S:val_196373",
+    "D:44.00"
+   ],
+   [
+    "S:val_196372      ",
+    "S:val_196373",
+    "D:44.00"
+   ],
+   [
+    "S:val_196372      ",
+    "S:val_196373",
+    "D:44.00"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "8b803bfcd301",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": false,
+  "limit1": false,
+  "limit2": false,
+  "cex_rows": {
+   "customer_address": 2,
+   "date_dim": 2,
+   "item": 2,
+   "store": 2,
+   "customer": 2,
+   "promotion": 2,
+   "store_sales": 2
+  },
+  "n1": 1,
+  "n2": 1,
+  "q1_rows": [
+   [
+    null,
+    null,
+    null
+   ]
+  ],
+  "q2_rows": [
+   [
+    "D:0",
+    null,
+    null
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    0,
+    0,
+    null,
+    "D:0"
+   ]
+  ]
+ },
+ {
+  "pair_id": "60eacdde4cb8",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": false,
+  "limit1": false,
+  "limit2": true,
+  "cex_rows": {
+   "date_dim": 13,
+   "item": 13,
+   "store": 13,
+   "store_sales": 13
+  },
+  "n1": 0,
+  "n2": 2,
+  "q1_rows": [],
+  "q2_rows": [
+   [
+    "S:whatever                                          ",
+    "I:1999",
+    "D:212443.750000000000",
+    "D:169955.00",
+    "D:254932.50",
+    "D:170013.00"
+   ],
+   [
+    "S:whatever                                          ",
+    "I:1999",
+    "D:212443.750000000000",
+    "D:254932.50",
+    "D:170071.00",
+    "D:169955.00"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "b3a2e0dbd099",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": false,
+  "limit1": false,
+  "limit2": true,
+  "cex_rows": {
+   "date_dim": 14,
+   "item": 40,
+   "store_returns": 14,
+   "catalog_returns": 14,
+   "web_returns": 14,
+   "web_sales": 14,
+   "catalog_sales": 14,
+   "store_sales": 14
+  },
+  "n1": 0,
+  "n2": 1,
+  "q1_rows": [],
+  "q2_rows": [
+   [
+    "I:2001",
+    "I:2002",
+    null,
+    "I:200557",
+    "I:200571",
+    "I:200572",
+    "I:-108619",
+    "I:-93102",
+    "I:15517",
+    "D:-184781.00"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "da51949c2581",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": false,
+  "limit1": false,
+  "limit2": true,
+  "cex_rows": {
+   "date_dim": 13,
+   "item": 13,
+   "store": 13,
+   "store_sales": 13
+  },
+  "n1": 0,
+  "n2": 2,
+  "q1_rows": [],
+  "q2_rows": [
+   [
+    null,
+    "S:whatever                                          ",
+    "S:Karen Brown",
+    "S:Sandoval-Peters",
+    "I:2001",
+    "D:212443.750000000000",
+    "D:169955.00",
+    "D:254932.50",
+    "D:170013.00"
+   ],
+   [
+    null,
+    "S:whatever                                          ",
+    "S:Karen Brown",
+    "S:Sandoval-Peters",
+    "I:2001",
+    "D:212443.750000000000",
+    "D:254932.50",
+    "D:170071.00",
+    "D:169955.00"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "d28107506a81",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": true,
+  "limit1": false,
+  "limit2": true,
+  "cex_rows": {
+   "date_dim": 13,
+   "item": 13,
+   "call_center": 13,
+   "catalog_sales": 13
+  },
+  "n1": 0,
+  "n2": 2,
+  "q1_rows": [],
+  "q2_rows": [
+   [
+    "S:Ronald Padilla",
+    "I:2000",
+    "I:12",
+    "D:163638.750000000000",
+    "D:130911.00",
+    "D:196366.50",
+    "D:131001.00"
+   ],
+   [
+    "S:Ronald Padilla",
+    "I:2000",
+    "I:1",
+    "D:163638.750000000000",
+    "D:196366.50",
+    "D:131091.00",
+    "D:130911.00"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "6b8908f5aca1",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": true,
+  "limit1": false,
+  "limit2": true,
+  "cex_rows": {
+   "date_dim": 26,
+   "item": 26,
+   "call_center": 26,
+   "catalog_sales": 26
+  },
+  "n1": 0,
+  "n2": 4,
+  "q1_rows": [],
+  "q2_rows": [
+   [
+    null,
+    "I:2000",
+    "I:12",
+    "D:200473.750000000000",
+    "D:160379.00",
+    "D:240568.50",
+    "D:160469.00"
+   ],
+   [
+    null,
+    "I:2000",
+    "I:12",
+    "D:180931.250000000000",
+    "D:144745.00",
+    "D:217117.50",
+    "D:144835.00"
+   ],
+   [
+    null,
+    "I:2000",
+    "I:1",
+    "D:180931.250000000000",
+    "D:217117.50",
+    "D:144925.00",
+    "D:144745.00"
+   ],
+   [
+    null,
+    "I:2000",
+    "I:1",
+    "D:200473.750000000000",
+    "D:240568.50",
+    "D:160559.00",
+    "D:160379.00"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "4f1f2bc1b7ea",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": false,
+  "limit1": false,
+  "limit2": false,
+  "cex_rows": {
+   "date_dim": 1,
+   "warehouse": 1,
+   "item": 1,
+   "catalog_returns": 1,
+   "catalog_sales": 1
+  },
+  "n1": 1,
+  "n2": 1,
+  "q1_rows": [
+   [
+    "S:rU",
+    "S:early",
+    "D:0",
+    "D:21.00"
+   ]
+  ],
+  "q2_rows": [
+   [
+    "S:rU",
+    "S:early           ",
+    "D:0",
+    "D:21.00"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": true,
+  "tol4_multiset": true,
+  "tol6_multiset": true,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    0,
+    1,
+    "S:early",
+    "S:early           "
+   ]
+  ]
+ },
+ {
+  "pair_id": "ede24adaeb92",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": false,
+  "limit1": false,
+  "limit2": true,
+  "cex_rows": {
+   "customer_address": 13,
+   "customer_demographics": 13,
+   "date_dim": 1,
+   "customer": 13,
+   "store_sales": 13
+  },
+  "n1": 0,
+  "n2": 1,
+  "q1_rows": [],
+  "q2_rows": [
+   [
+    "S:Y",
+    "S:0",
+    "S:apply               ",
+    "I:1",
+    "I:1231",
+    "I:1",
+    "S:stop      ",
+    "I:1"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "ede24adaeb92",
+  "tool": "sqlwitness",
+  "ddl_mode": "repaired",
+  "in_hstar": false,
+  "limit1": false,
+  "limit2": true,
+  "cex_rows": {
+   "dbgen_version": 0,
+   "customer_address": 4,
+   "customer_demographics": 15,
+   "date_dim": 4,
+   "warehouse": 0,
+   "ship_mode": 0,
+   "time_dim": 0,
+   "reason": 0,
+   "income_band": 0,
+   "item": 0,
+   "store": 0,
+   "call_center": 0,
+   "customer": 14,
+   "web_site": 0,
+   "store_returns": 0,
+   "household_demographics": 0,
+   "web_page": 0,
+   "promotion": 0,
+   "catalog_page": 0,
+   "inventory": 0,
+   "catalog_returns": 0,
+   "web_returns": 0,
+   "web_sales": 14,
+   "catalog_sales": 7,
+   "store_sales": 19
+  },
+  "n1": 0,
+  "n2": 1,
+  "q1_rows": [],
+  "q2_rows": [
+   [
+    "S:A",
+    "S:d",
+    "S:TN                  ",
+    "I:1",
+    "I:2002",
+    "I:1",
+    "S:AL        ",
+    "I:1"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "2fd1b3ca6e72",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": true,
+  "limit1": true,
+  "limit2": true,
+  "cex_rows": {
+   "date_dim": 13,
+   "item": 13,
+   "inventory": 13,
+   "catalog_sales": 13
+  },
+  "n1": 1,
+  "n2": 13,
+  "q1_rows": [
+   [
+    "S:val_200805      ",
+    "S:val_200806",
+    "D:29.00"
+   ]
+  ],
+  "q2_rows": [
+   [
+    "S:val_200805      ",
+    "S:val_200806",
+    "D:29.00"
+   ],
+   [
+    "S:val_200805      ",
+    "S:val_200806",
+    "D:29.00"
+   ],
+   [
+    "S:val_200805      ",
+    "S:val_200806",
+    "D:29.00"
+   ],
+   [
+    "S:val_200805      ",
+    "S:val_200806",
+    "D:29.00"
+   ],
+   [
+    "S:val_200805      ",
+    "S:val_200806",
+    "D:29.00"
+   ],
+   [
+    "S:val_200805      ",
+    "S:val_200806",
+    "D:29.00"
+   ],
+   [
+    "S:val_200805      ",
+    "S:val_200806",
+    "D:29.00"
+   ],
+   [
+    "S:val_200805      ",
+    "S:val_200806",
+    "D:29.00"
+   ],
+   [
+    "S:val_200805      ",
+    "S:val_200806",
+    "D:29.00"
+   ],
+   [
+    "S:val_200805      ",
+    "S:val_200806",
+    "D:29.00"
+   ],
+   [
+    "S:val_200805      ",
+    "S:val_200806",
+    "D:29.00"
+   ],
+   [
+    "S:val_200805      ",
+    "S:val_200806",
+    "D:29.00"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "810c6355a1f1",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": true,
+  "limit1": true,
+  "limit2": false,
+  "cex_rows": {
+   "item": 29
+  },
+  "n1": 0,
+  "n2": 13,
+  "q1_rows": [],
+  "q2_rows": [
+   [
+    "S:Anthony Flores                                    "
+   ],
+   [
+    "S:Antonio Woods                                     "
+   ],
+   [
+    "S:Brittany Hoffman                                  "
+   ],
+   [
+    "S:Charles Blevins                                   "
+   ],
+   [
+    "S:Deanna Woodard                                    "
+   ],
+   [
+    "S:Elizabeth Green                                   "
+   ],
+   [
+    "S:Joshua Johnson                                    "
+   ],
+   [
+    "S:Mrs. Sara Hebert                                  "
+   ],
+   [
+    "S:Richard Garcia                                    "
+   ],
+   [
+    "S:Sarah Frost                                       "
+   ],
+   [
+    "S:Sherri Guzman                                     "
+   ],
+   [
+    "S:Steven Martin                                     "
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true
+ },
+ {
+  "pair_id": "38d08307e2e0",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": false,
+  "limit1": false,
+  "limit2": false,
+  "cex_rows": {
+   "date_dim": 1,
+   "warehouse": 1,
+   "item": 1,
+   "catalog_returns": 1,
+   "catalog_sales": 1
+  },
+  "n1": 1,
+  "n2": 1,
+  "q1_rows": [
+   [
+    "S:jZ",
+    "S:force",
+    "I:11554",
+    "I:11567",
+    "I:11554",
+    "I:11567"
+   ]
+  ],
+  "q2_rows": [
+   [
+    "S:jZ",
+    "S:force           ",
+    "I:11554",
+    "I:11567",
+    "I:11554",
+    "I:11567"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": true,
+  "tol4_multiset": true,
+  "tol6_multiset": true,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    0,
+    1,
+    "S:force",
+    "S:force           "
+   ]
+  ]
+ },
+ {
+  "pair_id": "c94cef008b30",
+  "tool": "lasso",
+  "ddl_mode": "true",
+  "in_hstar": false,
+  "limit1": false,
+  "limit2": true,
+  "cex_rows": {
+   "date_dim": 13,
+   "item": 13,
+   "store": 13,
+   "store_sales": 13
+  },
+  "n1": 1,
+  "n2": 1,
+  "q1_rows": [
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "I:1"
+   ]
+  ],
+  "q2_rows": [
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "D:0",
+    "I:1"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    0,
+    8,
+    null,
+    "D:0"
+   ]
+  ]
+ },
+ {
+  "pair_id": "c94cef008b30",
+  "tool": "sqlwitness",
+  "ddl_mode": "repaired",
+  "in_hstar": false,
+  "limit1": false,
+  "limit2": true,
+  "cex_rows": {
+   "dbgen_version": 0,
+   "customer_address": 0,
+   "customer_demographics": 0,
+   "date_dim": 1,
+   "warehouse": 0,
+   "ship_mode": 0,
+   "time_dim": 0,
+   "reason": 0,
+   "income_band": 0,
+   "item": 0,
+   "store": 0,
+   "call_center": 0,
+   "customer": 0,
+   "web_site": 0,
+   "store_returns": 0,
+   "household_demographics": 0,
+   "web_page": 0,
+   "promotion": 0,
+   "catalog_page": 0,
+   "inventory": 0,
+   "catalog_returns": 0,
+   "web_returns": 0,
+   "web_sales": 0,
+   "catalog_sales": 0,
+   "store_sales": 1
+  },
+  "n1": 1,
+  "n2": 1,
+  "q1_rows": [
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "I:1"
+   ]
+  ],
+  "q2_rows": [
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "D:0",
+    "I:1"
+   ]
+  ],
+  "exact_multiset": false,
+  "exact_ordered": false,
+  "tol2_multiset": false,
+  "tol4_multiset": false,
+  "tol6_multiset": false,
+  "rev_same_q1": true,
+  "rev_same_q2": true,
+  "cell_diffs": [
+   [
+    0,
+    8,
+    null,
+    "D:0"
+   ]
+  ]
+ }
+]

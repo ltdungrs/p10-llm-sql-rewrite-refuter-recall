@@ -1,0 +1,6 @@
+{"pair_id": "sqs_tpcds_025", "tool": "lasso", "replay": "CONFIRMED", "detail": "|r1|=13 |r2|=13 limit=100,100 order_by=True; multisets differ", "ddl_mode": "widened"}
+{"pair_id": "sqs_tpcds_040", "tool": "lasso", "replay": "CONFIRMED", "detail": "|r1|=13 |r2|=13 limit=100,100 order_by=True; multisets differ", "ddl_mode": "widened"}
+{"pair_id": "sqs_tpcds_056", "tool": "lasso", "replay": "CONFIRMED", "detail": "|r1|=45 |r2|=45 limit=100,100 order_by=True; multisets differ", "ddl_mode": "widened"}
+{"pair_id": "sqs_tpcds_061", "tool": "lasso", "replay": "CONFIRMED", "detail": "|r1|=89 |r2|=89 limit=100,100 order_by=True; multisets differ", "ddl_mode": "widened"}
+{"pair_id": "logos_dsb_query018", "tool": "lasso", "replay": "NOT_CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=100,100 order_by=True; results equal", "ddl_mode": "widened"}
+{"pair_id": "logos_dsb_query084", "tool": "lasso", "replay": "CONFIRMED", "detail": "|r1|=13 |r2|=13 limit=100,100 order_by=True; multisets differ", "ddl_mode": "widened"}

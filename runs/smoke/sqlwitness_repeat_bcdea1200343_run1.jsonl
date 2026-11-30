@@ -1,0 +1,1 @@
+{"pair_id": "bcdea1200343", "tool": "sqlwitness", "tool_version": "bab13266a12694e890d9f85033a396b7d92641c4", "verdict": "UNKNOWN", "time_s": 12.945, "counterexample": null, "msg": "no counterexample; iterations=64; tool elapsed=11.76s; stop=📊 Statistical termination (laplace) — coverage saturated"}

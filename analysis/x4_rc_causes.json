@@ -1,0 +1,12 @@
+{
+ "note": "Cause per REFUTED RC-all pair, assigned by reading the printed outputs in x4_rc_diag.json and the query text (DEVIATION_X4_2026-11-30.md). Not threshold-produced.",
+ "categories": {
+  "genuine_null_vs_zero": {"label": "Genuine: aggregate over empty input gives NULL in q1 and 0 in q2", "pairs": ["fceb65d6881d", "8b803bfcd301", "c94cef008b30"]},
+  "genuine_dup_rows": {"label": "Genuine: q2 drops the GROUP BY, so repeated item rows appear 13 times against once in q1", "pairs": ["5dee9542d349", "2fd1b3ca6e72"]},
+  "dialect_char_padding": {"label": "Dialect/type artifact: CHAR trailing blanks (q2 returns padded text, q1 trimmed)", "pairs": ["4f1f2bc1b7ea", "38d08307e2e0"]},
+  "undetermined": {"label": "Undetermined: row sets differ on a loadable instance, mechanism not read", "pairs": ["5f45d908c846", "c18937b4ba68", "c4edbc91e566", "117c9a13fd29", "60eacdde4cb8", "b3a2e0dbd099", "da51949c2581", "d28107506a81", "6b8908f5aca1", "ede24adaeb92", "810c6355a1f1"]},
+  "refuter_bug": {"label": "Refuter bug", "pairs": []},
+  "replay_artifact": {"label": "Replay/DDL artifact", "pairs": []},
+  "precision_only": {"label": "Precision only", "pairs": []}
+ }
+}

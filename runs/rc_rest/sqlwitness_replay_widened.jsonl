@@ -1,0 +1,9 @@
+{"pair_id": "5f45d908c846", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=2 limit=100,100 order_by=True; multisets differ", "ddl_mode": "widened"}
+{"pair_id": "c4edbc91e566", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=0 |r2|=1 limit=None,100 order_by=False; multisets differ", "ddl_mode": "widened"}
+{"pair_id": "233c5ff5b0f8", "tool": "sqlwitness", "replay": "REPLAY_ERROR", "detail": "ERROR_ASYMMETRIC (one query errors on the instance): q1=division by zero | q2=None", "ddl_mode": "widened"}
+{"pair_id": "385acf616a0e", "tool": "sqlwitness", "replay": "REPLAY_ERROR", "detail": "ERROR_ASYMMETRIC (one query errors on the instance): q1=division by zero | q2=None", "ddl_mode": "widened"}
+{"pair_id": "ede24adaeb92", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=0 |r2|=1 limit=None,100 order_by=False; multisets differ", "ddl_mode": "widened"}
+{"pair_id": "16d709d33018", "tool": "sqlwitness", "replay": "NOT_CONFIRMED", "detail": "|r1|=0 |r2|=0 limit=None,100 order_by=False; results equal", "ddl_mode": "widened"}
+{"pair_id": "1f359d352559", "tool": "sqlwitness", "replay": "NOT_CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=100,100 order_by=False; results equal", "ddl_mode": "widened"}
+{"pair_id": "8ad714a5489f", "tool": "sqlwitness", "replay": "REPLAY_ERROR", "detail": "ERROR_ASYMMETRIC (one query errors on the instance): q1=None | q2=division by zero", "ddl_mode": "widened"}
+{"pair_id": "c94cef008b30", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=None,100 order_by=False; multisets differ", "ddl_mode": "widened"}

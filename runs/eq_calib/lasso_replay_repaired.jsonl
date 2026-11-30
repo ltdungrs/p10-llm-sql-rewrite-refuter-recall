@@ -1,0 +1,6 @@
+{"pair_id": "sqs_tpcds_025", "tool": "lasso", "replay": "CONFIRMED", "detail": "|r1|=13 |r2|=13 limit=100,100 order_by=True; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "sqs_tpcds_040", "tool": "lasso", "replay": "CONFIRMED", "detail": "|r1|=13 |r2|=13 limit=100,100 order_by=True; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "sqs_tpcds_056", "tool": "lasso", "replay": "CONFIRMED", "detail": "|r1|=45 |r2|=45 limit=100,100 order_by=True; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "sqs_tpcds_061", "tool": "lasso", "replay": "CONFIRMED", "detail": "|r1|=89 |r2|=89 limit=100,100 order_by=True; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "logos_dsb_query018", "tool": "lasso", "replay": "CONFIRMED", "detail": "|r1|=5 |r2|=5 limit=100,100 order_by=True; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "logos_dsb_query084", "tool": "lasso", "replay": "CONFIRMED", "detail": "|r1|=13 |r2|=13 limit=100,100 order_by=True; multisets differ", "ddl_mode": "repaired"}

@@ -1,0 +1,198 @@
+2026-11-29T17:42:52 DONE neq_calib/qed n=88
+2026-11-29T17:42:52 DONE neq_calib/sqlsolver n=88
+2026-11-29T17:42:52 DONE neq_calib/sqlwitness n=88
+2026-11-29T17:42:52 DONE neq_calib/lasso n=88
+2026-11-29T17:42:52 DONE neq_calib/sqlwitness_r2 n=88
+2026-11-29T17:42:52 DONE neq_calib/sqlwitness_r3 n=88
+2026-11-29T17:42:52 DONE hstar/qed n=102
+2026-11-29T17:42:52 DONE hstar/sqlsolver n=102
+2026-11-29T17:42:52 DONE hstar/sqlwitness n=102
+2026-11-29T17:42:52 DONE hstar/lasso n=102
+2026-11-29T17:42:52 DONE hstar/sqlwitness_r2 n=102
+2026-11-29T17:42:52 DONE hstar/sqlwitness_r3 n=102
+2026-11-29T17:42:52 DONE eq_calib/qed n=127
+2026-11-29T17:42:52 DONE eq_calib/sqlsolver n=127
+2026-11-29T17:42:52 DONE eq_calib/sqlwitness n=127
+2026-11-29T17:42:52 DONE eq_calib/lasso n=127
+2026-11-29T17:42:53 DONE rc_rest/qed n=521
+2026-11-29T17:42:53 DONE rc_rest/sqlsolver n=521
+2026-11-29T17:42:53 DONE rc_rest/sqlwitness n=521
+2026-11-29T17:44:40 rc_rest/lasso chunk=2 new=2 rc=0 106s 
+2026-11-29T17:46:55 rc_rest/lasso chunk=2 new=2 rc=0 135s 
+2026-11-29T17:49:11 rc_rest/lasso chunk=2 new=2 rc=0 136s 
+2026-11-29T17:51:28 rc_rest/lasso chunk=2 new=2 rc=0 137s 
+2026-11-29T17:53:51 rc_rest/lasso chunk=2 new=2 rc=0 143s 
+2026-11-29T17:56:37 rc_rest/lasso chunk=2 new=2 rc=0 165s 
+2026-11-29T17:59:23 rc_rest/lasso chunk=2 new=2 rc=0 165s 
+2026-11-29T18:01:43 rc_rest/lasso chunk=2 new=2 rc=0 140s 
+2026-11-29T18:04:07 rc_rest/lasso chunk=2 new=2 rc=0 144s 
+2026-11-29T18:06:19 rc_rest/lasso chunk=2 new=2 rc=0 132s 
+2026-11-29T18:08:44 rc_rest/lasso chunk=2 new=2 rc=0 144s 
+2026-11-29T18:10:36 rc_rest/lasso chunk=2 new=2 rc=0 112s 
+2026-11-29T18:12:09 rc_rest/lasso chunk=2 new=2 rc=0 93s 
+2026-11-29T18:13:35 rc_rest/lasso chunk=2 new=2 rc=0 85s 
+2026-11-29T18:15:02 rc_rest/lasso chunk=2 new=2 rc=0 87s 
+2026-11-29T18:16:49 rc_rest/lasso chunk=2 new=2 rc=0 106s 
+2026-11-29T18:18:44 rc_rest/lasso chunk=2 new=2 rc=0 115s 
+2026-11-29T18:21:11 rc_rest/lasso chunk=2 new=2 rc=0 147s 
+2026-11-29T18:22:43 rc_rest/lasso chunk=2 new=2 rc=0 93s 
+2026-11-29T18:24:37 rc_rest/lasso chunk=2 new=2 rc=0 114s 
+2026-11-29T18:26:59 rc_rest/lasso chunk=2 new=2 rc=0 142s 
+2026-11-29T18:29:21 rc_rest/lasso chunk=2 new=2 rc=0 141s 
+2026-11-29T18:32:09 rc_rest/lasso chunk=2 new=2 rc=0 168s 
+2026-11-29T18:34:57 rc_rest/lasso chunk=2 new=2 rc=0 168s 
+2026-11-29T18:36:36 rc_rest/lasso chunk=2 new=2 rc=0 99s 
+2026-11-29T18:38:54 rc_rest/lasso chunk=2 new=2 rc=0 138s 
+2026-11-29T18:41:38 rc_rest/lasso chunk=2 new=2 rc=0 164s 
+2026-11-29T18:43:50 rc_rest/lasso chunk=2 new=2 rc=0 132s 
+2026-11-29T18:46:02 rc_rest/lasso chunk=2 new=2 rc=0 131s 
+2026-11-29T18:47:54 rc_rest/lasso chunk=2 new=2 rc=0 113s 
+2026-11-29T18:50:28 rc_rest/lasso chunk=2 new=2 rc=0 153s 
+2026-11-29T18:52:28 rc_rest/lasso chunk=2 new=2 rc=0 120s 
+2026-11-29T18:54:42 rc_rest/lasso chunk=2 new=2 rc=0 133s 
+2026-11-29T18:57:02 rc_rest/lasso chunk=2 new=2 rc=0 139s 
+2026-11-29T18:59:36 rc_rest/lasso chunk=2 new=2 rc=0 154s 
+2026-11-29T19:00:59 rc_rest/lasso chunk=2 new=2 rc=0 83s 
+2026-11-29T19:03:47 rc_rest/lasso chunk=2 new=2 rc=0 168s 
+2026-11-29T19:05:15 rc_rest/lasso chunk=2 new=2 rc=0 88s 
+2026-11-29T19:06:42 rc_rest/lasso chunk=2 new=2 rc=0 87s 
+2026-11-29T19:08:57 rc_rest/lasso chunk=2 new=2 rc=0 135s 
+2026-11-29T19:10:47 rc_rest/lasso chunk=2 new=2 rc=0 109s 
+2026-11-29T19:11:55 rc_rest/lasso chunk=2 new=2 rc=0 68s 
+2026-11-29T19:13:55 rc_rest/lasso chunk=2 new=2 rc=0 120s 
+2026-11-29T19:16:36 rc_rest/lasso chunk=2 new=2 rc=0 160s 
+2026-11-29T19:18:50 rc_rest/lasso chunk=2 new=2 rc=0 134s 
+2026-11-29T19:20:32 rc_rest/lasso chunk=2 new=2 rc=0 102s 
+2026-11-29T19:22:18 rc_rest/lasso chunk=2 new=2 rc=0 106s 
+2026-11-29T19:24:06 rc_rest/lasso chunk=2 new=2 rc=0 108s 
+2026-11-29T19:26:24 rc_rest/lasso chunk=2 new=2 rc=0 138s 
+2026-11-29T19:28:41 rc_rest/lasso chunk=2 new=2 rc=0 136s 
+2026-11-29T19:31:02 rc_rest/lasso chunk=2 new=2 rc=0 141s 
+2026-11-29T19:32:30 rc_rest/lasso chunk=2 new=2 rc=0 88s 
+2026-11-29T19:34:55 rc_rest/lasso chunk=2 new=2 rc=0 145s 
+2026-11-29T19:36:54 rc_rest/lasso chunk=2 new=2 rc=0 119s 
+2026-11-29T19:38:21 rc_rest/lasso chunk=2 new=2 rc=0 87s 
+2026-11-29T19:41:03 rc_rest/lasso chunk=2 new=2 rc=0 162s 
+2026-11-29T19:42:45 rc_rest/lasso chunk=2 new=2 rc=0 102s 
+2026-11-29T19:44:15 rc_rest/lasso chunk=2 new=2 rc=0 90s 
+2026-11-29T19:46:04 rc_rest/lasso chunk=2 new=2 rc=0 109s 
+2026-11-29T19:48:14 rc_rest/lasso chunk=2 new=2 rc=0 129s 
+2026-11-29T19:50:22 rc_rest/lasso chunk=2 new=2 rc=0 128s 
+2026-11-29T19:52:28 rc_rest/lasso chunk=2 new=2 rc=0 126s 
+2026-11-29T19:54:39 rc_rest/lasso chunk=2 new=2 rc=0 131s 
+2026-11-29T19:56:50 rc_rest/lasso chunk=2 new=2 rc=0 130s 
+2026-11-29T19:59:16 rc_rest/lasso chunk=2 new=2 rc=0 146s 
+2026-11-29T20:01:07 rc_rest/lasso chunk=2 new=2 rc=0 111s 
+2026-11-29T20:03:25 rc_rest/lasso chunk=2 new=2 rc=0 137s 
+2026-11-29T20:06:11 rc_rest/lasso chunk=2 new=2 rc=0 166s 
+2026-11-29T20:08:17 rc_rest/lasso chunk=2 new=2 rc=0 126s 
+2026-11-29T20:10:40 rc_rest/lasso chunk=2 new=2 rc=0 143s 
+2026-11-29T20:13:26 rc_rest/lasso chunk=2 new=2 rc=0 166s 
+2026-11-29T20:15:01 rc_rest/lasso chunk=2 new=2 rc=0 95s 
+2026-11-29T20:17:06 rc_rest/lasso chunk=2 new=2 rc=0 124s 
+2026-11-29T20:19:52 rc_rest/lasso chunk=2 new=2 rc=0 166s 
+2026-11-29T20:21:59 rc_rest/lasso chunk=2 new=2 rc=0 127s 
+2026-11-29T20:24:00 rc_rest/lasso chunk=2 new=2 rc=0 120s 
+2026-11-29T20:26:02 rc_rest/lasso chunk=2 new=2 rc=0 122s 
+2026-11-29T20:27:58 rc_rest/lasso chunk=2 new=2 rc=0 115s 
+2026-11-29T20:29:53 rc_rest/lasso chunk=2 new=2 rc=0 115s 
+2026-11-29T20:31:59 rc_rest/lasso chunk=2 new=2 rc=0 125s 
+2026-11-29T20:33:52 rc_rest/lasso chunk=2 new=2 rc=0 113s 
+2026-11-29T20:36:25 rc_rest/lasso chunk=2 new=2 rc=0 153s 
+2026-11-29T20:38:33 rc_rest/lasso chunk=2 new=2 rc=0 128s 
+2026-11-29T20:41:21 rc_rest/lasso chunk=2 new=2 rc=0 168s 
+2026-11-29T20:43:24 rc_rest/lasso chunk=2 new=2 rc=0 123s 
+2026-11-29T20:45:22 rc_rest/lasso chunk=2 new=2 rc=0 117s 
+2026-11-29T20:48:03 rc_rest/lasso chunk=2 new=2 rc=0 161s 
+2026-11-29T20:49:36 rc_rest/lasso chunk=2 new=2 rc=0 93s 
+2026-11-29T20:51:33 rc_rest/lasso chunk=2 new=2 rc=0 116s 
+2026-11-29T20:54:21 rc_rest/lasso chunk=2 new=2 rc=0 168s 
+2026-11-29T20:56:26 rc_rest/lasso chunk=2 new=2 rc=0 124s 
+2026-11-29T20:58:37 rc_rest/lasso chunk=2 new=2 rc=0 131s 
+2026-11-29T21:00:40 rc_rest/lasso chunk=2 new=2 rc=0 123s 
+2026-11-29T21:03:28 rc_rest/lasso chunk=2 new=2 rc=0 168s 
+2026-11-29T21:04:38 rc_rest/lasso chunk=2 new=2 rc=0 70s 
+2026-11-29T21:06:15 rc_rest/lasso chunk=2 new=2 rc=0 97s 
+2026-11-29T21:09:04 rc_rest/lasso chunk=2 new=2 rc=0 168s 
+2026-11-29T21:11:22 rc_rest/lasso chunk=2 new=2 rc=0 138s 
+2026-11-29T21:12:37 rc_rest/lasso chunk=2 new=2 rc=0 74s 
+2026-11-29T21:14:59 rc_rest/lasso chunk=2 new=2 rc=0 142s 
+2026-11-29T21:16:52 rc_rest/lasso chunk=2 new=2 rc=0 113s 
+2026-11-29T21:19:17 rc_rest/lasso chunk=2 new=2 rc=0 145s 
+2026-11-29T21:21:33 rc_rest/lasso chunk=2 new=2 rc=0 136s 
+2026-11-29T21:23:44 rc_rest/lasso chunk=2 new=2 rc=0 131s 
+2026-11-29T21:26:35 rc_rest/lasso chunk=2 new=2 rc=0 169s 
+2026-11-29T21:28:59 rc_rest/lasso chunk=2 new=2 rc=0 144s 
+2026-11-29T21:30:53 rc_rest/lasso chunk=2 new=2 rc=0 113s 
+2026-11-29T21:33:00 rc_rest/lasso chunk=2 new=2 rc=0 127s 
+2026-11-29T21:34:49 rc_rest/lasso chunk=2 new=2 rc=0 109s 
+2026-11-29T21:36:39 rc_rest/lasso chunk=2 new=2 rc=0 111s 
+2026-11-29T21:39:29 rc_rest/lasso chunk=2 new=2 rc=0 170s 
+2026-11-29T21:42:11 rc_rest/lasso chunk=2 new=2 rc=0 161s 
+2026-11-29T21:44:57 rc_rest/lasso chunk=2 new=2 rc=0 166s 
+2026-11-29T21:47:39 rc_rest/lasso chunk=2 new=2 rc=0 161s 
+2026-11-29T21:50:06 rc_rest/lasso chunk=2 new=2 rc=0 147s 
+2026-11-29T21:52:40 rc_rest/lasso chunk=2 new=2 rc=0 154s 
+2026-11-29T21:55:05 rc_rest/lasso chunk=2 new=2 rc=0 145s 
+2026-11-29T21:57:16 rc_rest/lasso chunk=2 new=2 rc=0 130s 
+2026-11-29T22:00:04 rc_rest/lasso chunk=2 new=2 rc=0 168s 
+2026-11-29T22:02:31 rc_rest/lasso chunk=2 new=2 rc=0 146s 
+2026-11-29T22:05:12 rc_rest/lasso chunk=2 new=2 rc=0 161s 
+2026-11-29T22:07:13 rc_rest/lasso chunk=2 new=2 rc=0 120s 
+2026-11-29T22:08:44 rc_rest/lasso chunk=2 new=2 rc=0 91s 
+2026-11-29T22:10:55 rc_rest/lasso chunk=2 new=2 rc=0 131s 
+2026-11-29T22:13:39 rc_rest/lasso chunk=2 new=2 rc=0 164s 
+2026-11-29T22:15:42 rc_rest/lasso chunk=2 new=2 rc=0 123s 
+2026-11-29T22:18:19 rc_rest/lasso chunk=2 new=2 rc=0 157s 
+2026-11-29T22:20:44 rc_rest/lasso chunk=2 new=2 rc=0 145s 
+2026-11-29T22:23:25 rc_rest/lasso chunk=2 new=2 rc=0 160s 
+2026-11-29T22:25:10 rc_rest/lasso chunk=2 new=2 rc=0 104s 
+2026-11-29T22:26:58 rc_rest/lasso chunk=2 new=2 rc=0 108s 
+2026-11-29T22:29:45 rc_rest/lasso chunk=2 new=2 rc=0 167s 
+2026-11-29T22:32:34 rc_rest/lasso chunk=2 new=2 rc=0 168s 
+2026-11-29T22:34:10 rc_rest/lasso chunk=2 new=2 rc=0 96s 
+2026-11-29T22:36:34 rc_rest/lasso chunk=2 new=2 rc=0 144s 
+2026-11-29T22:39:23 rc_rest/lasso chunk=2 new=2 rc=0 168s 
+2026-11-29T22:41:38 rc_rest/lasso chunk=2 new=2 rc=0 135s 
+2026-11-29T22:43:55 rc_rest/lasso chunk=2 new=2 rc=0 137s 
+2026-11-29T22:45:36 rc_rest/lasso chunk=2 new=2 rc=0 101s 
+2026-11-29T22:46:42 rc_rest/lasso chunk=2 new=2 rc=0 65s 
+2026-11-29T22:49:11 rc_rest/lasso chunk=2 new=2 rc=0 149s 
+2026-11-29T22:51:16 rc_rest/lasso chunk=2 new=2 rc=0 125s 
+2026-11-29T22:54:04 rc_rest/lasso chunk=2 new=2 rc=0 167s 
+2026-11-29T22:55:38 rc_rest/lasso chunk=2 new=2 rc=0 94s 
+2026-11-29T22:57:55 rc_rest/lasso chunk=2 new=2 rc=0 137s 
+2026-11-29T22:59:19 rc_rest/lasso chunk=2 new=2 rc=0 83s 
+2026-11-29T23:01:24 rc_rest/lasso chunk=2 new=2 rc=0 125s 
+2026-11-29T23:02:54 rc_rest/lasso chunk=2 new=2 rc=0 90s 
+2026-11-29T23:05:05 rc_rest/lasso chunk=2 new=2 rc=0 131s 
+2026-11-29T23:06:53 rc_rest/lasso chunk=2 new=2 rc=0 108s 
+2026-11-29T23:09:09 rc_rest/lasso chunk=2 new=2 rc=0 136s 
+2026-11-29T23:11:18 rc_rest/lasso chunk=2 new=2 rc=0 129s 
+2026-11-29T23:13:44 rc_rest/lasso chunk=2 new=2 rc=0 145s 
+2026-11-29T23:16:09 rc_rest/lasso chunk=2 new=2 rc=0 145s 
+2026-11-29T23:18:43 rc_rest/lasso chunk=2 new=2 rc=0 154s 
+2026-11-29T23:20:46 rc_rest/lasso chunk=2 new=2 rc=0 123s 
+2026-11-29T23:23:11 rc_rest/lasso chunk=2 new=2 rc=0 145s 
+2026-11-29T23:25:20 rc_rest/lasso chunk=2 new=2 rc=0 128s 
+2026-11-29T23:28:06 rc_rest/lasso chunk=2 new=2 rc=0 166s 
+2026-11-29T23:30:10 rc_rest/lasso chunk=2 new=2 rc=0 124s 
+2026-11-29T23:32:23 rc_rest/lasso chunk=2 new=2 rc=0 133s 
+2026-11-29T23:34:52 rc_rest/lasso chunk=2 new=2 rc=0 149s 
+2026-11-29T23:37:17 rc_rest/lasso chunk=2 new=2 rc=0 144s 
+2026-11-29T23:39:09 rc_rest/lasso chunk=2 new=2 rc=0 112s 
+2026-11-29T23:41:35 rc_rest/lasso chunk=2 new=2 rc=0 146s 
+2026-11-29T23:44:23 rc_rest/lasso chunk=2 new=2 rc=0 167s 
+2026-11-29T23:45:41 rc_rest/lasso chunk=2 new=2 rc=0 78s 
+2026-11-29T23:48:17 rc_rest/lasso chunk=2 new=2 rc=0 155s 
+2026-11-29T23:50:16 rc_rest/lasso chunk=2 new=2 rc=0 119s 
+2026-11-29T23:53:05 rc_rest/lasso chunk=2 new=2 rc=0 168s 
+2026-11-29T23:55:48 rc_rest/lasso chunk=2 new=2 rc=0 163s 
+2026-11-29T23:57:51 rc_rest/lasso chunk=2 new=2 rc=0 123s 
+2026-11-30T00:00:26 rc_rest/lasso chunk=2 new=2 rc=0 154s 
+2026-11-30T00:02:25 rc_rest/lasso chunk=2 new=2 rc=0 119s 
+2026-11-30T00:04:47 rc_rest/lasso chunk=2 new=2 rc=0 142s 
+2026-11-30T00:07:05 rc_rest/lasso chunk=2 new=2 rc=0 138s 
+2026-11-30T00:09:42 rc_rest/lasso chunk=2 new=2 rc=0 157s 
+2026-11-30T00:11:17 rc_rest/lasso chunk=2 new=2 rc=0 95s 
+2026-11-30T00:11:17 DONE rc_rest/lasso n=521

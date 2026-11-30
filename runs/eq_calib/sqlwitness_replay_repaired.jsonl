@@ -1,0 +1,8 @@
+{"pair_id": "sqs_tpcds_025", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=100,100 order_by=True; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "sqs_tpcds_040", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=2 |r2|=2 limit=100,100 order_by=True; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "sqs_tpcds_056", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=100,100 order_by=True; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "sqs_tpcds_061", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=100,100 order_by=True; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "logos_dsb_query080", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=100,100 order_by=True; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "logos_dsb_query081", "tool": "sqlwitness", "replay": "NOT_CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=100,100 order_by=True; results equal", "ddl_mode": "repaired"}
+{"pair_id": "logos_dsb_query084", "tool": "sqlwitness", "replay": "CONFIRMED", "detail": "|r1|=1 |r2|=1 limit=100,100 order_by=True; multisets differ", "ddl_mode": "repaired"}
+{"pair_id": "logos_dsb_query092", "tool": "sqlwitness", "replay": "REPLAY_ERROR", "detail": "both queries error: q1=division by zero | q2=division by zero", "ddl_mode": "repaired"}
