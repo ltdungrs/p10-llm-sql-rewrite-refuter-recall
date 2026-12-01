@@ -1,0 +1,59 @@
+{
+ "c18937b4ba68": {
+  "q1_has_moy_filter": true,
+  "q2_lacks_moy_range_filter": true,
+  "instance_date_row_outside_1_12": true
+ },
+ "c4edbc91e566": {
+  "q1_has_moy_filter": true,
+  "q2_lacks_moy_range_filter": true,
+  "instance_date_row_outside_1_12": true
+ },
+ "ede24adaeb92": {
+  "q1_has_moy_filter": true,
+  "q2_lacks_moy_range_filter": true,
+  "instance_date_row_outside_1_12": true
+ },
+ "5f45d908c846": {
+  "q2_uses_sk_range": true,
+  "instance_has_sk_inside_range_but_date_outside": true
+ },
+ "60eacdde4cb8": {
+  "q1_equi_join_on_key": true,
+  "q2_window_partition_on_key": true,
+  "null_key": "item.i_category",
+  "instance_has_null_key": true
+ },
+ "da51949c2581": {
+  "q1_equi_join_on_key": true,
+  "q2_window_partition_on_key": true,
+  "null_key": "item.i_category",
+  "instance_has_null_key": true
+ },
+ "d28107506a81": {
+  "q1_equi_join_on_key": true,
+  "q2_window_partition_on_key": true,
+  "null_key": "item.i_category",
+  "instance_has_null_key": true
+ },
+ "6b8908f5aca1": {
+  "q1_equi_join_on_key": true,
+  "q2_window_partition_on_key": true,
+  "null_key": "call_center.cc_name",
+  "instance_has_null_key": true
+ },
+ "b3a2e0dbd099": {
+  "q1_equi_join_on_key": true,
+  "q2_window_partition_on_key": true,
+  "null_key": "item.i_brand_id",
+  "instance_has_null_key": true
+ },
+ "117c9a13fd29": {
+  "q2_lacks_not_null_neighbour_filter": true,
+  "q2_output_has_null_psum_or_nsum": true
+ },
+ "810c6355a1f1": {
+  "q2_has_cast_char5": true,
+  "instance_has_size_large_z": true
+ }
+}

@@ -1,0 +1,287 @@
+[
+ {
+  "pair_id": "c18937b4ba68",
+  "tool": "lasso",
+  "category": "dropped_moy",
+  "edit": "instance",
+  "unedited": {
+   "n1": 0,
+   "n2": 1,
+   "multiset_equal": false
+  },
+  "rows_edited": 26,
+  "edited": {
+   "n1": 1,
+   "n2": 1,
+   "multiset_equal": true
+  }
+ },
+ {
+  "pair_id": "c4edbc91e566",
+  "tool": "sqlwitness",
+  "category": "dropped_moy",
+  "edit": "instance",
+  "unedited": {
+   "n1": 0,
+   "n2": 1,
+   "multiset_equal": false
+  },
+  "rows_edited": 11,
+  "edited": {
+   "n1": 1,
+   "n2": 1,
+   "multiset_equal": true
+  }
+ },
+ {
+  "pair_id": "ede24adaeb92",
+  "tool": "lasso",
+  "category": "dropped_moy",
+  "edit": "instance",
+  "unedited": {
+   "n1": 0,
+   "n2": 1,
+   "multiset_equal": false
+  },
+  "rows_edited": 1,
+  "edited": {
+   "n1": 1,
+   "n2": 1,
+   "multiset_equal": true
+  }
+ },
+ {
+  "pair_id": "ede24adaeb92",
+  "tool": "sqlwitness",
+  "category": "dropped_moy",
+  "edit": "instance",
+  "unedited": {
+   "n1": 0,
+   "n2": 1,
+   "multiset_equal": false
+  },
+  "rows_edited": 3,
+  "edited": {
+   "n1": 1,
+   "n2": 1,
+   "multiset_equal": true
+  }
+ },
+ {
+  "pair_id": "5f45d908c846",
+  "tool": "sqlwitness",
+  "category": "datesk_range",
+  "edit": "instance",
+  "unedited": {
+   "n1": 1,
+   "n2": 2,
+   "multiset_equal": false
+  },
+  "rows_edited": 4,
+  "edited": {
+   "n1": 1,
+   "n2": 2,
+   "multiset_equal": false
+  }
+ },
+ {
+  "pair_id": "5f45d908c846",
+  "tool": "sqlwitness",
+  "category": "dangling_date_sk",
+  "edit": "instance",
+  "unedited": {
+   "n1": 1,
+   "n2": 2,
+   "multiset_equal": false
+  },
+  "rows_edited": 0,
+  "edited": {
+   "n1": 1,
+   "n2": 2,
+   "multiset_equal": false
+  }
+ },
+ {
+  "pair_id": "5f45d908c846",
+  "tool": "sqlwitness",
+  "category": "datesk_and_dangling",
+  "edit": "instance",
+  "unedited": {
+   "n1": 1,
+   "n2": 2,
+   "multiset_equal": false
+  },
+  "rows_edited": 6,
+  "edited": {
+   "n1": 1,
+   "n2": 1,
+   "multiset_equal": true
+  }
+ },
+ {
+  "pair_id": "60eacdde4cb8",
+  "tool": "lasso",
+  "category": "null_key",
+  "edit": "instance",
+  "unedited": {
+   "n1": 0,
+   "n2": 2,
+   "multiset_equal": false
+  },
+  "rows_edited": 13,
+  "edited": {
+   "n1": 2,
+   "n2": 2,
+   "multiset_equal": true
+  }
+ },
+ {
+  "pair_id": "da51949c2581",
+  "tool": "lasso",
+  "category": "null_key",
+  "edit": "instance",
+  "unedited": {
+   "n1": 0,
+   "n2": 2,
+   "multiset_equal": false
+  },
+  "rows_edited": 13,
+  "edited": {
+   "n1": 2,
+   "n2": 2,
+   "multiset_equal": true
+  }
+ },
+ {
+  "pair_id": "d28107506a81",
+  "tool": "lasso",
+  "category": "null_key",
+  "edit": "instance",
+  "unedited": {
+   "n1": 0,
+   "n2": 2,
+   "multiset_equal": false
+  },
+  "rows_edited": 13,
+  "edited": {
+   "n1": 2,
+   "n2": 2,
+   "multiset_equal": true
+  }
+ },
+ {
+  "pair_id": "6b8908f5aca1",
+  "tool": "lasso",
+  "category": "null_key",
+  "edit": "instance",
+  "unedited": {
+   "n1": 0,
+   "n2": 4,
+   "multiset_equal": false
+  },
+  "rows_edited": 26,
+  "edited": {
+   "n1": 4,
+   "n2": 4,
+   "multiset_equal": true
+  }
+ },
+ {
+  "pair_id": "b3a2e0dbd099",
+  "tool": "lasso",
+  "category": "null_key",
+  "edit": "instance",
+  "unedited": {
+   "n1": 0,
+   "n2": 1,
+   "multiset_equal": false
+  },
+  "rows_edited": 40,
+  "edited": {
+   "n1": 1,
+   "n2": 1,
+   "multiset_equal": true
+  }
+ },
+ {
+  "pair_id": "117c9a13fd29",
+  "tool": "lasso",
+  "category": "boundary_rows",
+  "edit": "q2",
+  "unedited": {
+   "n1": 0,
+   "n2": 2,
+   "multiset_equal": false
+  },
+  "edited": {
+   "n1": 0,
+   "n2": 0,
+   "multiset_equal": true
+  }
+ },
+ {
+  "pair_id": "117c9a13fd29",
+  "tool": "sqlwitness",
+  "category": "boundary_rows",
+  "edit": "q2",
+  "unedited": {
+   "n1": 0,
+   "n2": 2,
+   "multiset_equal": false
+  },
+  "edited": {
+   "n1": 0,
+   "n2": 0,
+   "multiset_equal": true
+  }
+ },
+ {
+  "pair_id": "117c9a13fd29",
+  "tool": "sqlwitness_r2",
+  "category": "boundary_rows",
+  "edit": "q2",
+  "unedited": {
+   "n1": 0,
+   "n2": 2,
+   "multiset_equal": false
+  },
+  "edited": {
+   "n1": 0,
+   "n2": 0,
+   "multiset_equal": true
+  }
+ },
+ {
+  "pair_id": "117c9a13fd29",
+  "tool": "sqlwitness_r3",
+  "category": "boundary_rows",
+  "edit": "q2",
+  "unedited": {
+   "n1": 0,
+   "n2": 2,
+   "multiset_equal": false
+  },
+  "edited": {
+   "n1": 0,
+   "n2": 0,
+   "multiset_equal": true
+  }
+ },
+ {
+  "pair_id": "810c6355a1f1",
+  "tool": "lasso",
+  "category": "cast_char5",
+  "edit": "q2",
+  "unedited": {
+   "n1": 0,
+   "n2": 13,
+   "multiset_equal": false
+  },
+  "rows_edited": 2,
+  "edited": {
+   "n1": 0,
+   "n2": 0,
+   "multiset_equal": true
+  }
+ }
+]

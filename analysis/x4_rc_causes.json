@@ -1,12 +1,79 @@
 {
- "note": "Cause per REFUTED RC-all pair, assigned by reading the printed outputs in x4_rc_diag.json and the query text (DEVIATION_X4_2026-11-30.md). Not threshold-produced.",
+ "note": "v2 (2026-12-01). Cause per REFUTED RC-all pair, read from stored instances, outputs and query text; v1 (2026-11-30) kept as x4_rc_causes_v1_2026-11-30.json. No tool was re-run. Counterfactual edits on PostgreSQL 16 confirm all 11 (analysis/x4_counterfactual_2026-12-01.json).",
  "categories": {
-  "genuine_null_vs_zero": {"label": "Genuine: aggregate over empty input gives NULL in q1 and 0 in q2", "pairs": ["fceb65d6881d", "8b803bfcd301", "c94cef008b30"]},
-  "genuine_dup_rows": {"label": "Genuine: q2 drops the GROUP BY, so repeated item rows appear 13 times against once in q1", "pairs": ["5dee9542d349", "2fd1b3ca6e72"]},
-  "dialect_char_padding": {"label": "Dialect/type artifact: CHAR trailing blanks (q2 returns padded text, q1 trimmed)", "pairs": ["4f1f2bc1b7ea", "38d08307e2e0"]},
-  "undetermined": {"label": "Undetermined: row sets differ on a loadable instance, mechanism not read", "pairs": ["5f45d908c846", "c18937b4ba68", "c4edbc91e566", "117c9a13fd29", "60eacdde4cb8", "b3a2e0dbd099", "da51949c2581", "d28107506a81", "6b8908f5aca1", "ede24adaeb92", "810c6355a1f1"]},
-  "refuter_bug": {"label": "Refuter bug", "pairs": []},
-  "replay_artifact": {"label": "Replay/DDL artifact", "pairs": []},
-  "precision_only": {"label": "Precision only", "pairs": []}
+  "genuine_null_vs_zero": {
+   "label": "Genuine: aggregate over empty input gives NULL in q1 and 0 in q2",
+   "pairs": [
+    "fceb65d6881d",
+    "8b803bfcd301",
+    "c94cef008b30"
+   ]
+  },
+  "genuine_dup_rows": {
+   "label": "Genuine: q2 drops the GROUP BY, so repeated item rows appear 13 times against once in q1",
+   "pairs": [
+    "5dee9542d349",
+    "2fd1b3ca6e72"
+   ]
+  },
+  "dialect_char_padding": {
+   "label": "Dialect/type artifact: CHAR trailing blanks (q2 returns padded text, q1 trimmed)",
+   "pairs": [
+    "4f1f2bc1b7ea",
+    "38d08307e2e0"
+   ]
+  },
+  "refuter_bug": {
+   "label": "Refuter bug",
+   "pairs": []
+  },
+  "replay_artifact": {
+   "label": "Replay/DDL artifact",
+   "pairs": []
+  },
+  "precision_only": {
+   "label": "Precision only",
+   "pairs": []
+  },
+  "genuine_dropped_moy_predicate": {
+   "label": "Genuine: q2 drops the predicate d_moy BETWEEN 1 AND 12; the stored instance has a date row outside 1..12",
+   "pairs": [
+    "c18937b4ba68",
+    "c4edbc91e566",
+    "ede24adaeb92"
+   ]
+  },
+  "genuine_datesk_range": {
+   "label": "Genuine: q2 replaces the date predicate by a d_date_sk range; the stored instance has date_sk inside the range with a date outside it",
+   "pairs": [
+    "5f45d908c846"
+   ]
+  },
+  "genuine_null_key_vs_window": {
+   "label": "Genuine: q1 self-joins on columns with = (NULL never matches), q2 uses window PARTITION BY (NULLs group); the stored instance has a NULL partition key",
+   "pairs": [
+    "60eacdde4cb8",
+    "da51949c2581",
+    "d28107506a81",
+    "6b8908f5aca1",
+    "b3a2e0dbd099"
+   ]
+  },
+  "genuine_boundary_rows": {
+   "label": "Genuine: q2 keeps LAG/LEAD boundary rows whose psum or nsum is NULL; q1 inner join needs both neighbours",
+   "pairs": [
+    "117c9a13fd29"
+   ]
+  },
+  "dialect_cast_char5": {
+   "label": "Dialect/type artefact: q2 contains CAST(i_size AS CHAR(5)) which truncates the stored value large_z to large",
+   "pairs": [
+    "810c6355a1f1"
+   ]
+  },
+  "undetermined": {
+   "label": "Undetermined: mechanism cannot be isolated from the stored artefacts",
+   "pairs": []
+  }
  }
 }

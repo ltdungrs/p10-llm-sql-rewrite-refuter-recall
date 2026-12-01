@@ -1,6 +1,6 @@
 \begin{table}[t]
 \centering\small
-\caption{Diagnosed cause of the REFUTED RC-all pairs, read from the stored counterexamples run on PostgreSQL 16 (exploratory diagnosis of the lower-bound count; no tool re-run).}\label{tab:causes}
+\caption{Diagnosed cause of the REFUTED RC-all pairs, read from the stored counterexamples run on PostgreSQL 16 (exploratory diagnosis of the lower-bound count; no tool re-run; the CAST AS CHAR(5) category and the last four genuine-difference categories, 11 pairs in total, were confirmed by a counterfactual run on the stored instances).}\label{tab:causes}
 \begin{tabular}{lrr}
 \toprule
 Cause & RC-all pairs & of which H$^{*}$ \\
@@ -8,10 +8,15 @@ Cause & RC-all pairs & of which H$^{*}$ \\
 Refuter bug & 0 & 0 \\
 Replay or DDL artefact & 0 & 0 \\
 Dialect artefact (CHAR trailing blanks) & 2 & 0 \\
+Dialect artefact (CAST AS CHAR(5) truncates) & 1 & 1 \\
 Precision only & 0 & 0 \\
 Genuine: NULL against 0 on empty aggregate & 3 & 0 \\
 Genuine: dropped GROUP BY, duplicate rows & 2 & 2 \\
-Undetermined cause & 11 & 4 \\
+Genuine: NULL join key (self-join) against window partition & 5 & 2 \\
+Genuine: LAG/LEAD boundary rows kept & 1 & 1 \\
+Genuine: predicate d\_moy BETWEEN 1 AND 12 dropped & 3 & 0 \\
+Genuine: date key range replaces date predicate & 1 & 0 \\
+Undetermined cause & 0 & 0 \\
 \midrule
 Total & 18 & 6 \\
 \bottomrule

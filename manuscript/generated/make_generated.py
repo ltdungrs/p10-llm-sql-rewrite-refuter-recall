@@ -37,6 +37,7 @@ for a, p in P.items():
     for s in ('PROVED', 'REFUTED', 'UNRESOLVED'):
         rate('%s_%s' % (a, s[:3].lower()), p['states'][s], p['n_pairs'])
     N[a + '_ref_boot'] = '[%.1f%%, %.1f%%]' % tuple(100 * x for x in p['refuted_ci_cluster_boot'])
+    N[a + '_ref_bootf'] = '[%.3f, %.3f]' % tuple(p['refuted_ci_cluster_boot'])
     N[a + '_unres_prov'] = str(p['n_unresolved_after_provers'])
     N[a + '_unres_prov_clusters'] = str(p['n_clusters_unresolved_after_provers'])
     N[a + '_ref_clusters'] = str(p['n_clusters_with_refuted'])
@@ -60,6 +61,7 @@ for t in ('qed', 'sqlsolver'):
     N['rc_%s_unsup' % t] = str(v[t].get('UNSUPPORTED', 0)); N['rc_%s_err' % t] = str(v[t].get('ERROR', 0)); N['rc_%s_to' % t] = str(v[t].get('TIMEOUT', 0))
     N['rc_%s_noanswer' % t] = pc((v[t].get('UNSUPPORTED', 0) + v[t].get('ERROR', 0)) / 623, 0)
 mt = P['rc']['tool_time_median_s']
+N['rc_lasso_ge60'] = str(sum(1 for l_ in open(os.path.join(E1, 'analysis', 'classified_rc_all.jsonl'), encoding='utf-8') if (json.loads(l_)['times'].get('lasso') or 0) >= 60))
 N['med_lasso'] = '%.0f' % mt['lasso']; N['med_qed'] = '%.1f' % mt['qed']; N['med_sqs'] = '%.1f' % mt['sqlsolver']; N['med_sw'] = '%.1f' % mt['sqlwitness']
 cp, cr = P['rc']['cost']['prove_first'], P['rc']['cost']['refute_first']
 N['cost_pf_rc'] = '%.0f' % cp['total_s']; N['cost_rf_rc'] = '%.0f' % cr['total_s']
@@ -141,6 +143,10 @@ for nm, kk in (('strict', strictk), ('low', lowk), ('up', upk)):
 N['x3_need_k'] = str(den3 - math.ceil(num3 / 0.5))
 N['x3_other_tie'] = str(X3['other_limit_tie'])
 N['x3_ext_k'] = str(upk + X3['other_limit_tie']); N['x3_ext_rec'] = '%d/%d = %.3f' % (num3, den3 - upk - X3['other_limit_tie'], num3 / (den3 - upk - X3['other_limit_tie']))
+_ext = [p_ for p_ in X3['pairs'] if p_['cat'] in ('HEADER_ONLY', 'FLOAT_ONLY', 'ORDER_ONLY', 'ORDER_FLOAT', 'TRUNCATED') or (p_['cat'] == 'OTHER' and p_.get('limit_tie_possible'))]
+assert len(_ext) == int(N['x3_ext_k'])
+_m = sum(1 for p_ in _ext if p_['in_numerator'])
+N['x3_ext_rec_b'] = '%d/%d = %.3f' % (num3 - _m, den3 - len(_ext), (num3 - _m) / (den3 - len(_ext)))
 DIAG = {'dialect': 4, 'prec': 1, 'mixed': 1, 'genuine': 1}  # transcribed from R2_DIAGNOSIS item 1 (categorical, read by hand)
 assert sum(DIAG.values()) == int(N['eq_ref_k'])
 for k_, v_ in DIAG.items(): N['eq_diag_' + k_] = str(v_)
@@ -157,8 +163,25 @@ assert sum(1 for x in allx if x in HSET) == int(N['h_ref_k'])
 assert all(e.get('rev_same_q1') and e.get('rev_same_q2') for e in X4)
 for k_, v_ in XC.items():
     N['x4_' + k_] = str(len(v_['pairs'])); N['x4_' + k_ + '_h'] = str(sum(1 for x in v_['pairs'] if x in HSET))
-N['x4_genuine'] = str(len(XC['genuine_null_vs_zero']['pairs']) + len(XC['genuine_dup_rows']['pairs']))
-N['x4_genuine_h'] = str(sum(1 for k_ in ('genuine_null_vs_zero', 'genuine_dup_rows') for x in XC[k_]['pairs'] if x in HSET))
+GEN_K = [k_ for k_ in XC if k_.startswith('genuine')]
+N['x4_genuine'] = str(sum(len(XC[k_]['pairs']) for k_ in GEN_K))
+N['x4_genuine_h'] = str(sum(1 for k_ in GEN_K for x in XC[k_]['pairs'] if x in HSET))
+N['x4_undetermined_v1'] = str(len(json.load(open(os.path.join(E1, 'analysis', 'x4_rc_causes_v1_2026-11-30.json'), encoding='utf-8'))['categories']['undetermined']['pairs']))
+N['x4_reread'] = str(len(XC['genuine_null_key_vs_window']['pairs']) + len(XC['genuine_boundary_rows']['pairs']) + len(XC['genuine_dropped_moy_predicate']['pairs']) + len(XC['genuine_datesk_range']['pairs']) + len(XC['dialect_cast_char5']['pairs']))
+CF = json.load(open(os.path.join(E1, 'analysis', 'x4_counterfactual_2026-12-01.json'), encoding='utf-8'))
+_cfp = {}
+for e_ in CF:
+    b_ = e_['pair_id']
+    _cfp.setdefault(b_, False)
+    if (not e_['unedited'].get('multiset_equal', True)) and e_['edited'].get('multiset_equal') is True:
+        _cfp[b_] = True
+N['x4_cf_pairs'] = str(sum(1 for v_ in _cfp.values() if v_))
+N['x4_cf_total'] = str(len(_cfp))
+N['x4_cf_inst'] = str(sum(1 for e_ in CF if e_['edited'].get('multiset_equal') is True and not e_['unedited'].get('multiset_equal', True)))
+N['x4_cf_inst_all'] = str(len([e_ for e_ in CF if e_['category'] not in ('datesk_range', 'dangling_date_sk')]))
+assert N['x4_cf_pairs'] == N['x4_cf_total'] == N['x4_reread']
+N['x4_dialect_total'] = str(len(XC['dialect_char_padding']['pairs']) + len(XC['dialect_cast_char5']['pairs']))
+N['x4_dialect_total_h'] = str(sum(1 for k_ in ('dialect_char_padding', 'dialect_cast_char5') for x in XC[k_]['pairs'] if x in HSET))
 N['x4_total'] = str(len(allx)); N['x4_total_h'] = str(sum(1 for x in allx if x in HSET))
 json.dump(N, open(os.path.join(G, 'numbers.json'), 'w', encoding='utf-8', newline='\n'), indent=1, sort_keys=True)
 
@@ -187,7 +210,7 @@ for a, lab in [('neq', 'NEQ-calib'), ('h', HS), ('rest', 'RC-rest'), ('rc', 'RC-
     t += row(lab, N[a + '_pairs'], N[a + '_lasso'], N[a + '_sw'], N[a + '_both'], str(u))
 t += '\\bottomrule\n\\end{tabular}\n\\end{table}\n'
 W('tab_refuters.tex', t)
-t = '\\begin{table}[t]\n\\centering\\small\n\\caption{Total machine time (s) of the two tool orders, computed from the recorded per-tool times of the same runs. Resolved pairs are identical in both orders by construction.}\\label{tab:cost}\n\\begin{tabular}{lrrrr}\n\\toprule\n'
+t = '\\begin{table}[t]\n\\centering\\small\n\\caption{Total machine time (s) of the two tool orders, computed from the recorded per-tool times of the same runs. Resolved pairs are identical in both orders by construction. RC-all is H$^{*}$ (SQLWitness run three times) plus RC-rest (SQLWitness run once): in prove-first %.0f + %.0f = %.0f s, in refute-first %.0f + %.0f = %.0f s.}\\label{tab:cost}\n\\begin{tabular}{lrrrr}\n\\toprule\n' % tuple(P[a_]['cost'][m_]['total_s'] for m_ in ('prove_first', 'refute_first') for a_ in ('h', 'rest', 'rc'))
 t += row('Population', 'Prove-first', 'Refute-first', 'Difference', 'Resolved') + '\\midrule\n'
 for a, lab in (('h', HS), ('neq', 'NEQ-calib'), ('eq', 'EQ-calib'), ('rest', 'RC-rest'), ('rc', 'RC-all')):
     c1, c2 = P[a]['cost']['prove_first'], P[a]['cost']['refute_first']
@@ -230,20 +253,23 @@ for s, col in (('PROVED', '#4c78a8'), ('REFUTED', '#e45756'), ('UNRESOLVED', '#b
 ax.invert_yaxis(); ax.set_xlabel('share of pairs (%)'); ax.legend(ncol=3, fontsize=7, loc='upper center', bbox_to_anchor=(0.5, 1.22), frameon=False)
 ax.set_xlim(0, 100); plt.tight_layout(); plt.savefig(os.path.join(G, 'fig_states.png'), dpi=200); plt.close()
 fig, axs = plt.subplots(1, 2, figsize=(6.2, 2.4))
+TOTMAX = {k_: max(P[k_]['cost'][m_]['total_s'] for m_ in ('prove_first', 'refute_first')) for k_ in ('rc', 'h')}
 for ax, k, tt in ((axs[0], 'rc', 'RC-all'), (axs[1], 'h', 'H*')):
     for mode, col, lab in (('prove_first', '#4c78a8', 'prove-first'), ('refute_first', '#f58518', 'refute-first')):
         c = P[k]['coverage_curve'][mode]; tot_ = c[-1][0]
         ax.step([0] + [100 * x / tot_ for x, y in c], [0] + [y for x, y in c], where='post', color=col, label=lab)
-    ax.set_title(tt, fontsize=8); ax.set_xlabel('share of total machine time (%)', fontsize=7); ax.tick_params(labelsize=7)
+    ax.set_title(tt, fontsize=8); ax.set_xlabel('share of the larger total (%%): %.0f s' % TOTMAX[k], fontsize=7); ax.tick_params(labelsize=7)
 axs[0].set_ylabel('pairs resolved', fontsize=7); axs[0].legend(fontsize=7)
 plt.tight_layout(); plt.savefig(os.path.join(G, 'fig_cost.png'), dpi=200); plt.close()
 for name, cap, lab in (('fig_states', 'Share of pairs per three-state outcome. RC-all and H$^{*}$ answer the research questions; NEQ-calib and EQ-calib are calibration populations.', 'fig:states'),
-                       ('fig_cost', 'Pairs resolved against the share of total machine time spent, for the two tool orders on the same recorded runs.', 'fig:cost')):
+                       ('fig_cost', 'Pairs resolved against machine time spent, for the two tool orders on the same recorded runs. Both orders use the same denominator, the larger of the two total times of the population (stated on the axis), so the two curves are directly comparable.', 'fig:cost')):
     W(name + '.tex', '\\begin{figure}[t]\n\\centering\n\\includegraphics[width=0.95\\linewidth]{%s.png}\n\\caption{%s}\\label{%s}\n\\end{figure}\n' % (name, cap, lab))
-t = '\\begin{table}[t]\n\\centering\\small\n\\caption{Diagnosed cause of the REFUTED RC-all pairs, read from the stored counterexamples run on PostgreSQL 16 (exploratory diagnosis of the lower-bound count; no tool re-run).}\\label{tab:causes}\n\\begin{tabular}{lrr}\n\\toprule\n'
+t = '\\begin{table}[t]\n\\centering\\small\n\\caption{Diagnosed cause of the REFUTED RC-all pairs, read from the stored counterexamples run on PostgreSQL 16 (exploratory diagnosis of the lower-bound count; no tool re-run; the CAST AS CHAR(5) category and the last four genuine-difference categories, 11 pairs in total, were confirmed by a counterfactual run on the stored instances).}\\label{tab:causes}\n\\begin{tabular}{lrr}\n\\toprule\n'
 t += row('Cause', 'RC-all pairs', 'of which H$^{*}$') + '\\midrule\n'
-for k_, lab in (('refuter_bug', 'Refuter bug'), ('replay_artifact', 'Replay or DDL artefact'), ('dialect_char_padding', 'Dialect artefact (CHAR trailing blanks)'), ('precision_only', 'Precision only'),
-                ('genuine_null_vs_zero', 'Genuine: NULL against 0 on empty aggregate'), ('genuine_dup_rows', 'Genuine: dropped GROUP BY, duplicate rows'), ('undetermined', 'Undetermined cause')):
+for k_, lab in (('refuter_bug', 'Refuter bug'), ('replay_artifact', 'Replay or DDL artefact'), ('dialect_char_padding', 'Dialect artefact (CHAR trailing blanks)'), ('dialect_cast_char5', 'Dialect artefact (CAST AS CHAR(5) truncates)'), ('precision_only', 'Precision only'),
+                ('genuine_null_vs_zero', 'Genuine: NULL against 0 on empty aggregate'), ('genuine_dup_rows', 'Genuine: dropped GROUP BY, duplicate rows'),
+                ('genuine_null_key_vs_window', 'Genuine: NULL join key (self-join) against window partition'), ('genuine_boundary_rows', 'Genuine: LAG/LEAD boundary rows kept'),
+                ('genuine_dropped_moy_predicate', 'Genuine: predicate d\_moy BETWEEN 1 AND 12 dropped'), ('genuine_datesk_range', 'Genuine: date key range replaces date predicate'), ('undetermined', 'Undetermined cause')):
     t += row(lab, N['x4_' + k_], N['x4_' + k_ + '_h'])
 t += '\\midrule\n' + row('Total', N['x4_total'], N['x4_total_h']) + '\\bottomrule\n\\end{tabular}\n\\end{table}\n'
 W('tab_causes.tex', t)

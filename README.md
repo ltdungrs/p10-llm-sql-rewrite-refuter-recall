@@ -16,6 +16,10 @@ The study applies two formal provers (QED, SQLSolver) and three counterexample-b
 - `manuscript/generated/`: tables, figures and `numbers.json` produced from `analysis/metrics.json` by `make_generated.py`. No number in the paper is typed by hand. In this release copy two lines of `make_generated.py` read the precomputed `q*_has_materialized` flags instead of the SQL text (output identical to the paper build).
 - `SHA256SUMS.txt`: the single manifest of every file in this repository except itself.
 
+## Release history
+- v1.0.0 (2026-11-30): first public release (commit 04d9424, tag v1.0.0, unchanged).
+- v1.1.0 (2026-12-01): adds the counterfactual round for the 11 pairs of the cause table (`scripts/x4_counterfactual.py`, `analysis/x4_counterfactual_2026-12-01.json`), the re-read of those causes (`scripts/x4_addendum_causes.py`, `analysis/x4_addendum_checks_2026-12-01.json`, `analysis/x4_rc_causes.json`, with the first-pass file kept as `analysis/x4_rc_causes_v1_2026-11-30.json`), addenda X4-A1 and X4-A2 in `DEVIATION_X4_2026-11-30.md`, and the updated generator `manuscript/generated/make_generated.py` with the regenerated Table 3, Table 6 and Figure 2 (both orders on one shared time axis). Both new scripts read the SQL text of the pair files and need PostgreSQL 16 with the true DDL; as with the tool drivers they cannot run on the stripped pair files of this package. Their outputs are shipped.
+
 ## Verify the package
 ```
 sha256sum -c SHA256SUMS.txt
